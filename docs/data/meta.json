@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-28T15:26:13.962Z",
-  "durationMs": 21951,
+  "generatedAt": "2026-11-28T22:28:56.288Z",
+  "durationMs": 20819,
   "candidate": {
     "name": "Emily Griffioen",
     "headline": "Content & editorial QA — 10 years reviewing customer-facing marketing content",
@@ -148,49 +148,51 @@
     "maxAgeDays": 60
   },
   "counts": {
-    "fetched": 2611,
-    "unique": 1538,
-    "published": 92,
+    "fetched": 2629,
+    "unique": 1544,
+    "published": 100,
     "dropped": {
-      "location": 599,
+      "location": 618,
       "stale": 0,
-      "noTermMatch": 847
+      "noTermMatch": 826
     }
   },
   "terms": {
     "editor": 27,
     "email marketing specialist": 7,
+    "content specialist": 7,
     "qa analyst": 7,
-    "content specialist": 6,
-    "quality assurance analyst": 5,
     "content reviewer": 5,
     "proofreader": 4,
+    "quality assurance analyst": 4,
+    "content writer": 4,
+    "editorial assistant": 3,
+    "copywriter": 3,
     "technical writer": 3,
     "content operations": 3,
-    "editorial assistant": 2,
-    "copywriter": 2,
     "quality analyst": 2,
-    "content writer": 2,
+    "quality assurance specialist": 2,
+    "documentation specialist": 2,
     "copy editor": 2,
+    "quality specialist": 1,
     "content designer": 1,
     "editorial operations": 1,
     "freelance writer": 1,
-    "quality assurance specialist": 1,
     "content developer": 1,
     "content editor": 1,
     "qa specialist": 1,
     "production editor": 1,
-    "documentation specialist": 1,
     "editorial specialist": 1,
     "content producer": 1,
-    "content operations specialist": 1,
+    "product content specialist": 1,
+    "content marketing specialist": 1,
     "qa reviewer": 1,
     "technical editor": 1,
     "content quality": 1
   },
   "matchedIn": {
-    "title": 88,
-    "tags": 1,
+    "title": 94,
+    "tags": 3,
     "description": 3
   },
   "unmatched": [
@@ -270,11 +272,6 @@
       "source": "Jooble"
     },
     {
-      "title": "Remote Link Building Specialist - Editorial Outreach",
-      "company": "Rankite LLC",
-      "source": "Jooble"
-    },
-    {
       "title": "Revenue Operations Specialist",
       "company": "Virtual Vocations Inc",
       "source": "Jooble"
@@ -300,6 +297,11 @@
       "source": "Jooble"
     },
     {
+      "title": "iGaming Product Marketing Specialist",
+      "company": "DraftKings Inc.",
+      "source": "Jooble"
+    },
+    {
       "title": "Databricks QA Engineer (Remote, US)",
       "company": "V4C.ai",
       "source": "Jooble"
@@ -315,11 +317,6 @@
       "source": "Jooble"
     },
     {
-      "title": "Provider Enrollment Specialist",
-      "company": "Virtual Vocations Inc",
-      "source": "Jooble"
-    },
-    {
       "title": "Information Security Engineer, Product",
       "company": "Aptos",
       "source": "Jooble"
@@ -330,18 +327,13 @@
       "source": "Jooble"
     },
     {
-      "title": "AVP Information Technology",
-      "company": "Horace Mann",
-      "source": "Jooble"
-    },
-    {
       "title": "Chief Information Officer",
       "company": "campusworksinc",
       "source": "Jooble"
     },
     {
-      "title": "Chief Information Officer",
-      "company": "amplify",
+      "title": "AVP Information Technology",
+      "company": "Horace Mann",
       "source": "Jooble"
     },
     {
@@ -355,13 +347,8 @@
       "source": "Jooble"
     },
     {
-      "title": "Health Information Specialist II",
-      "company": "Datavant",
-      "source": "Jooble"
-    },
-    {
-      "title": "Associate Director, Medical Information",
-      "company": "Praxis Precision Medicines, Inc.",
+      "title": "Chief Information Officer",
+      "company": "amplify",
       "source": "Jooble"
     },
     {
@@ -370,18 +357,13 @@
       "source": "Jooble"
     },
     {
+      "title": "Health Information Specialist II",
+      "company": "Datavant",
+      "source": "Jooble"
+    },
+    {
       "title": "Senior Information Security Specialist",
       "company": "Halcyon",
-      "source": "Jooble"
-    },
-    {
-      "title": "Information Processing Clerk",
-      "company": "Jazz Imaging",
-      "source": "Jooble"
-    },
-    {
-      "title": "Information Security Analyst",
-      "company": "Harvard University",
       "source": "Jooble"
     },
     {
@@ -390,18 +372,23 @@
       "source": "Jooble"
     },
     {
-      "title": "Information Security Assurance Lead",
-      "company": "Lendscape",
+      "title": "Information Processing Clerk",
+      "company": "Jazz Imaging",
       "source": "Jooble"
     },
     {
-      "title": "Chief Information Security Officer",
-      "company": "Decentralized Masters",
+      "title": "Associate Director, Medical Information",
+      "company": "Praxis Precision Medicines, Inc.",
       "source": "Jooble"
     },
     {
-      "title": "Medical Information Representative",
-      "company": "EVERSANA",
+      "title": "Information Security Analyst",
+      "company": "Harvard University",
+      "source": "Jooble"
+    },
+    {
+      "title": "Information Security Administrator",
+      "company": "Peraton",
       "source": "Jooble"
     },
     {
@@ -410,17 +397,27 @@
       "source": "Jooble"
     },
     {
-      "title": "Information Processing Clerk",
-      "company": "Workforce Housing Group",
+      "title": "Information Systems Security Engineer",
+      "company": "Second-Front-Systems",
       "source": "Jooble"
     },
     {
-      "title": "Senior Information Security Engineer",
-      "company": "walrusfi",
+      "title": "Senior Director, Information Security",
+      "company": "prompt",
       "source": "Jooble"
     },
     {
-      "title": "Email Marketing Manager - REMOTE is OK",
+      "title": "Information Assurance Specialist",
+      "company": "The Squires Group",
+      "source": "Jooble"
+    },
+    {
+      "title": "Medical Information Representative",
+      "company": "EVERSANA",
+      "source": "Jooble"
+    },
+    {
+      "title": "Email Marketing Manager- REMOTE POSITION",
       "company": "3 Little Birds Interactive",
       "source": "Jooble"
     },
@@ -435,13 +432,8 @@
       "source": "Jooble"
     },
     {
-      "title": "Remote Email Marketing Associate — Lifecycle & Growth",
+      "title": "Remote Email Marketing Associate - Lifecycle Ops",
       "company": "Kiva.org",
-      "source": "Jooble"
-    },
-    {
-      "title": "Remote CRM Campaign Specialist - Email and SQL",
-      "company": "Apex Systems, LLC",
       "source": "Jooble"
     },
     {
@@ -493,25 +485,36 @@
       "title": "Manual QA Engineer",
       "company": "Bright Vision Technologies",
       "source": "Jooble"
+    },
+    {
+      "title": "Director, Integrated Marketing",
+      "company": "Precision AQ",
+      "source": "Jooble"
+    },
+    {
+      "title": "Director, Integrated Marketing",
+      "company": "Precision Medicine Group",
+      "source": "Jooble"
     }
   ],
-  "freshLast48h": 12,
-  "contract": 32,
+  "freshLast48h": 23,
+  "contract": 39,
   "modes": {
-    "writing": 18,
-    "reviewing": 74
+    "writing": 22,
+    "reviewing": 78
   },
   "technical": 3,
   "industries": {
-    "Marketing & advertising": 10,
+    "Marketing & advertising": 11,
     "Media & publishing": 7,
+    "Software & technology": 5,
     "Legal": 4,
-    "Software & technology": 4,
+    "Healthcare & life sciences": 4,
     "AI training & data annotation": 4,
-    "Healthcare & life sciences": 3,
     "Education & training": 3,
     "Manufacturing & logistics": 2,
     "Finance & insurance": 1,
+    "Retail & e-commerce": 1,
     "Travel & hospitality": 1,
     "Real estate & construction": 1
   },
@@ -548,7 +551,7 @@
       "id": "adzuna",
       "label": "Adzuna",
       "status": "ok",
-      "fetched": 189,
+      "fetched": 188,
       "warnings": [
         "michigan-remote \"freelance proofreader\": 0 results (Adzuna reports 0 total matches)",
         "michigan-remote \"contract editor\": 0 results (Adzuna reports 0 total matches)",
@@ -571,7 +574,7 @@
         "us-remote \"content auditor\": 0 results (Adzuna reports 0 total matches)",
         "us-remote \"quality editor\": 0 results (Adzuna reports 0 total matches)"
       ],
-      "ms": 8197
+      "ms": 8827
     },
     {
       "id": "jooble",
@@ -579,7 +582,7 @@
       "status": "ok",
       "fetched": 200,
       "warnings": [],
-      "ms": 2738
+      "ms": 2440
     },
     {
       "id": "remotive",
@@ -587,17 +590,17 @@
       "status": "ok",
       "fetched": 768,
       "warnings": [],
-      "ms": 1217
+      "ms": 1270
     },
     {
       "id": "weworkremotely",
       "label": "We Work Remotely",
       "status": "ok",
-      "fetched": 495,
+      "fetched": 508,
       "warnings": [
         "remote-marketing-jobs.rss: HTTP 301 Moved Permanently"
       ],
-      "ms": 2427
+      "ms": 2160
     },
     {
       "id": "himalayas",
@@ -605,15 +608,15 @@
       "status": "ok",
       "fetched": 240,
       "warnings": [],
-      "ms": 468
+      "ms": 321
     },
     {
       "id": "jobicy",
       "label": "Jobicy",
       "status": "ok",
-      "fetched": 285,
+      "fetched": 291,
       "warnings": [],
-      "ms": 5034
+      "ms": 4448
     },
     {
       "id": "remoteok",
@@ -621,7 +624,7 @@
       "status": "ok",
       "fetched": 100,
       "warnings": [],
-      "ms": 615
+      "ms": 437
     },
     {
       "id": "workingnomads",
@@ -629,7 +632,7 @@
       "status": "ok",
       "fetched": 36,
       "warnings": [],
-      "ms": 326
+      "ms": 78
     },
     {
       "id": "arbeitnow",
@@ -637,7 +640,7 @@
       "status": "ok",
       "fetched": 300,
       "warnings": [],
-      "ms": 218
+      "ms": 163
     }
   ]
 }
