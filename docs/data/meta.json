@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T19:00:55.482Z",
-  "durationMs": 37926,
+  "generatedAt": "2026-12-02T02:09:01.421Z",
+  "durationMs": 26402,
   "candidate": {
     "name": "Emily Griffioen",
     "headline": "Content & editorial QA — 10 years reviewing customer-facing marketing content",
@@ -148,69 +148,166 @@
     "maxAgeDays": 60
   },
   "counts": {
-    "fetched": 2786,
-    "unique": 1611,
-    "published": 95,
+    "fetched": 2753,
+    "unique": 1580,
+    "published": 89,
     "dropped": {
-      "location": 559,
+      "location": 545,
       "stale": 0,
-      "noTermMatch": 957
+      "noTermMatch": 946
     }
   },
   "terms": {
-    "email marketing specialist": 24,
-    "editor": 14,
-    "qa analyst": 8,
-    "content specialist": 8,
-    "managing editor": 6,
-    "content reviewer": 6,
-    "copywriter": 5,
-    "quality assurance analyst": 5,
-    "content writer": 4,
+    "editor": 23,
+    "content reviewer": 11,
+    "email marketing specialist": 6,
+    "content writer": 5,
+    "content specialist": 5,
+    "qa analyst": 4,
+    "proofreader": 4,
+    "technical writer": 3,
+    "qa specialist": 3,
+    "quality specialist": 2,
+    "quality analyst": 2,
     "quality assurance specialist": 2,
-    "content operations": 2,
+    "copy editor": 2,
+    "associate editor": 2,
+    "editorial assistant": 1,
     "content designer": 1,
-    "quality analyst": 1,
     "freelance writer": 1,
-    "content developer": 1,
+    "editorial coordinator": 1,
     "production editor": 1,
-    "qa specialist": 1,
     "documentation specialist": 1,
-    "e-commerce content specialist": 1,
+    "campaign operations specialist": 1,
+    "content developer": 1,
+    "proposal writer": 1,
     "content producer": 1,
-    "content moderator": 1,
-    "technical writer": 1
+    "content operations": 1,
+    "copywriter": 1,
+    "qa reviewer": 1,
+    "content quality": 1,
+    "technical editor": 1
   },
   "matchedIn": {
-    "title": 92,
-    "tags": 1,
-    "description": 2
+    "title": 74,
+    "tags": 14,
+    "description": 1
   },
   "unmatched": [
     {
-      "title": "Remote Business Email Marketing Agent – Nationwide – Call Now (405) 801-9601 Detroit, MI",
-      "company": "Transportation Hiring Hub",
+      "title": "Editorial & Learning Associate (Remote)",
+      "company": "Cengage Group",
       "source": "Adzuna"
     },
     {
-      "title": "French Bilingual Product Quality Assurance Agent (Remote - Michigan)",
-      "company": "Morley",
+      "title": "Photo and Visual Editors - Remote",
+      "company": "YO AI Labs",
       "source": "Adzuna"
     },
     {
-      "title": "Automated Test Engineer",
-      "company": "Eliassen Group",
+      "title": "Editorial Director - Remote",
+      "company": "AHIMA",
       "source": "Adzuna"
     },
     {
-      "title": "Director, Medical Information, Content & Review (U.S. Remote)",
-      "company": "ADC Therapeutics",
+      "title": "Graphic Design & Editorial Expert - Remote",
+      "company": "YO HR Consultancy",
+      "source": "Adzuna"
+    },
+    {
+      "title": "Editorial Design Expert - Remote",
+      "company": "YO AI Labs",
+      "source": "Adzuna"
+    },
+    {
+      "title": "Freelance English into Mongolian - Technical Marketing - Remote (Chicago)",
+      "company": "Jobgether",
+      "source": "Adzuna"
+    },
+    {
+      "title": "Freelance English into Mongolian - Technical Marketing - Remote (Portland)",
+      "company": "Jobgether",
+      "source": "Adzuna"
+    },
+    {
+      "title": "Freelance English into Mongolian - Technical Marketing - Remote (Boston)",
+      "company": "Jobgether",
+      "source": "Adzuna"
+    },
+    {
+      "title": "Freelance English into Mongolian - Technical Marketing - Remote (Denver)",
+      "company": "Jobgether",
+      "source": "Adzuna"
+    },
+    {
+      "title": "Freelance English into Mongolian - Technical Marketing - Remote (Austin)",
+      "company": "Jobgether",
+      "source": "Adzuna"
+    },
+    {
+      "title": "Freelance English into Mongolian - Technical Marketing - Remote (Raleigh)",
+      "company": "Jobgether",
+      "source": "Adzuna"
+    },
+    {
+      "title": "Freelance English into Mongolian - Technical Marketing - Remote (Seattle)",
+      "company": "Jobgether",
+      "source": "Adzuna"
+    },
+    {
+      "title": "Freelance English into Mongolian - Technical Marketing - Remote (Dallas)",
+      "company": "Jobgether",
+      "source": "Adzuna"
+    },
+    {
+      "title": "Freelance English into Mongolian - Technical Marketing - Remote (San Francisco Bay Area)",
+      "company": "Jobgether",
+      "source": "Adzuna"
+    },
+    {
+      "title": "Freelance English into Mongolian - Technical Marketing - Remote (Philadelphia)",
+      "company": "Jobgether",
+      "source": "Adzuna"
+    },
+    {
+      "title": "Freelance English into Mongolian - Technical Marketing - Remote (Indianapolis)",
+      "company": "Jobgether",
+      "source": "Adzuna"
+    },
+    {
+      "title": "Freelance English into Mongolian - Technical Marketing - Remote (Washington)",
+      "company": "Jobgether",
+      "source": "Adzuna"
+    },
+    {
+      "title": "Freelance English into Mongolian - Technical Marketing - Remote (Phoenix)",
+      "company": "Jobgether",
+      "source": "Adzuna"
+    },
+    {
+      "title": "Freelance English into Mongolian - Technical Marketing - Remote (San Diego)",
+      "company": "Jobgether",
+      "source": "Adzuna"
+    },
+    {
+      "title": "Freelance English into Mongolian - Technical Marketing - Remote (New York)",
+      "company": "Jobgether",
       "source": "Adzuna"
     },
     {
       "title": "Lawyer - Remote, Contract",
       "company": "Xperteez Technology",
       "source": "Adzuna"
+    },
+    {
+      "title": "Remote",
+      "company": "24-MAG",
+      "source": "Adzuna"
+    },
+    {
+      "title": "Director, Medical Information, Content & Review (U.S. Remote)",
+      "company": "ADC Therapeutics",
+      "source": "Himalayas"
     },
     {
       "title": "Website Content Review Scheduling Assistant",
@@ -238,275 +335,187 @@
       "source": "Adzuna"
     },
     {
-      "title": "Pharmaceutical Sales - Neuroscience Hospital Specialist - Bakersfield, CA",
-      "company": "Otsuka",
-      "source": "Adzuna"
-    },
-    {
-      "title": "Executive Sales Director, Precision Oncology (Great Midwest)",
-      "company": "Quest Diagnostics",
-      "source": "Adzuna"
-    },
-    {
-      "title": "Director, Newsletter & Email Marketing (REMOTE)",
-      "company": "BenefitHub",
-      "source": "Adzuna"
-    },
-    {
-      "title": "Remote Email Marketing Campaign Contractor – Call Now (405) 801-9601 Long Beach, CA",
-      "company": "Transportation Hiring Hub",
-      "source": "Adzuna"
-    },
-    {
-      "title": "Marketing Email Preference Clerk",
-      "company": "HRS Talent Solutions",
-      "source": "Adzuna"
-    },
-    {
-      "title": "Remote Data Entry & Email Marketing Contractor – Call Now (405) 801-9601 Minneapolis, MN",
-      "company": "Transportation Hiring Hub",
-      "source": "Adzuna"
-    },
-    {
-      "title": "Remote Data Entry & Email Marketing Contractor – Call Now (405) 801-9601 San Diego, CA",
-      "company": "Transportation Hiring Hub",
-      "source": "Adzuna"
-    },
-    {
-      "title": "PT Digital Marketing Specialist (Remote)",
-      "company": "American Dental Hygienists' Association",
-      "source": "Adzuna"
-    },
-    {
-      "title": "Marketing Email List Administration Assistant",
-      "company": "HRS Talent Solutions",
-      "source": "Adzuna"
-    },
-    {
-      "title": "Remote Online Ad Posting & Data Entry Specialist – Call Now (405) 801-9601 Miami, FL",
-      "company": "Transportation Hiring Hub",
-      "source": "Adzuna"
-    },
-    {
-      "title": "Remote Contact Form Filler & Data Entry Specialist – Call Now (405) 801-9601 Milwaukee, WI",
-      "company": "Transportation Hiring Hub",
-      "source": "Adzuna"
-    },
-    {
-      "title": "Remote Email Campaign & Data Entry Specialist – Call Now (405) 801-9601 Mesa, AZ",
-      "company": "Transportation Hiring Hub",
-      "source": "Adzuna"
-    },
-    {
-      "title": "Online Marketing Research & Data Entry Specialist – Call Now (405) 801-9601 Atlanta, GA",
-      "company": "Transportation Hiring Hub",
-      "source": "Adzuna"
-    },
-    {
-      "title": "Remote Company Research & Email Outreach Specialist – Call Now (405) 801-9601 Denver, CO",
-      "company": "Transportation Hiring Hub",
-      "source": "Adzuna"
-    },
-    {
-      "title": "Data Entry & Email Outreach Specialist – Work From Home – Call Now (405) 801-9601 Dallas, TX",
-      "company": "Transportation Hiring Hub",
-      "source": "Adzuna"
-    },
-    {
-      "title": "Online Marketing Research & Data Entry Specialist – Call Now (405) 801-9601 Arlington, VA",
-      "company": "Transportation Hiring Hub",
-      "source": "Adzuna"
-    },
-    {
-      "title": "Work From Home Lead Generation & Email Outreach Specialist – Call Now (405) 801-9601 San Francisco, CA",
-      "company": "Transportation Hiring Hub",
-      "source": "Adzuna"
-    },
-    {
-      "title": "Remote Ad Posting & Business Outreach Specialist – Call Now (405) 801-9601 Minneapolis, MN",
-      "company": "Transportation Hiring Hub",
-      "source": "Adzuna"
-    },
-    {
-      "title": "Work From Home Ad Posting Specialist – Call Now (405) 801-9601 Raleigh, NC",
-      "company": "Transportation Hiring Hub",
-      "source": "Adzuna"
-    },
-    {
-      "title": "Remote Digital Marketing & Data Entry Specialist – Call Now (405) 801-9601 Virginia Beach, VA",
-      "company": "Transportation Hiring Hub",
-      "source": "Adzuna"
-    },
-    {
-      "title": "Remote Website Contact Form & Email Outreach Specialist – Call Now (405) 801-9601 Las Vegas, NV",
-      "company": "Transportation Hiring Hub",
-      "source": "Adzuna"
-    },
-    {
-      "title": "Remote Classified Ad Posting & Data Entry Specialist – Call Now (405) 801-9601 Cleveland, OH",
-      "company": "Transportation Hiring Hub",
-      "source": "Adzuna"
-    },
-    {
-      "title": "Online Email Campaign & Research Specialist – Call Now (405) 801-9601 Sacramento, CA",
-      "company": "Transportation Hiring Hub",
-      "source": "Adzuna"
-    },
-    {
-      "title": "Flexible Online Ad Posting & Email Marketing Agent – Call Now (405) 801-9601 NYC, NY",
-      "company": "Transportation Hiring Hub",
-      "source": "Adzuna"
-    },
-    {
-      "title": "Remote Advertising Support & Data Entry Specialist – Call Now (405) 801-9601 Bakersfield, CA",
-      "company": "Transportation Hiring Hub",
-      "source": "Adzuna"
-    },
-    {
-      "title": "Work From Home Email Campaign Specialist – Call Now (405) 801-9601 Tucson, AZ",
-      "company": "Transportation Hiring Hub",
-      "source": "Adzuna"
-    },
-    {
-      "title": "Online Ad Posting & Email Outreach Contractor – Call Now (405) 801-9601 Wichita, KS",
-      "company": "Transportation Hiring Hub",
-      "source": "Adzuna"
-    },
-    {
-      "title": "Work From Home Marketing Data Entry Agent – Call Now (405) 801-9601 Arlington, VA",
-      "company": "Transportation Hiring Hub",
-      "source": "Adzuna"
-    },
-    {
-      "title": "Quality Assurance Engineer (Remote)",
-      "company": "Troy Web Consulting",
-      "source": "Adzuna"
-    },
-    {
-      "title": "Nurse Practitioner, ACCESS Program (Part Time) - California",
-      "company": "Withings",
-      "source": "Adzuna"
-    },
-    {
-      "title": "Remote Email Campaign Specialist - Travel Marketing",
-      "company": "Railbookers Group",
+      "title": "Director, Editorial",
+      "company": "Princeton10",
       "source": "Jooble"
     },
     {
-      "title": "Email Marketing Manager - REMOTE is OK",
-      "company": "3 Little Birds Interactive",
+      "title": "HR Operations Sr. Specialist (101271)",
+      "company": "American Honda Motor Co., Inc.",
       "source": "Jooble"
     },
     {
-      "title": "Remote Email Marketing Associate - Lifecycle Ops",
-      "company": "Kiva.org",
+      "title": "Director, Head of Editorial & Content",
+      "company": "Agility Robotics",
       "source": "Jooble"
     },
     {
-      "title": "Remote Email Marketing & Lifecycle Associate",
-      "company": "Kiva.org",
+      "title": "Operations Support Specialist",
+      "company": "Honda Federal Credit Union",
       "source": "Jooble"
     },
     {
-      "title": "Email Marketing Associate — Remote & Lifecycle Growth",
-      "company": "Kiva.org",
+      "title": "Product Developer",
+      "company": "Virtual Vocations Inc",
       "source": "Jooble"
     },
     {
-      "title": "Remote Programmatic Coordinator: Campaigns & Optimization",
-      "company": "AXM (Ars X Machina)",
+      "title": "Remote Product Manager - User Content Engagement",
+      "company": "KForce",
       "source": "Jooble"
     },
     {
-      "title": "Remote SFMC Email Producer — Campaigns, Automations & QA",
-      "company": "SGF Global Inc",
+      "title": "Remote Product Manager - User Content Engagement",
+      "company": "Kforce Technology Staffing",
       "source": "Jooble"
     },
     {
-      "title": "Remote Inbound CSR for Donor Campaigns",
-      "company": "ACD Direct",
+      "title": "Chief Product and Experience Officer",
+      "company": "Workshop Hiring",
       "source": "Jooble"
     },
     {
-      "title": "Systems Designer for Scaled Social Campaigns (Remote)",
-      "company": "Sway Creative Labs",
+      "title": "UX Writer, Product Experience",
+      "company": "Bask Health",
       "source": "Jooble"
     },
     {
-      "title": "Remote Communications Lead: Campaigns, Awards & Content",
-      "company": "Colliers",
+      "title": "Lead Product Marketing Manager - REMOTE",
+      "company": "BMC Software",
       "source": "Jooble"
     },
     {
-      "title": "Quality Assurance Technician",
-      "company": "Jack Link's Protein Snacks",
+      "title": "Producer (Video Production)",
+      "company": "Jobgether",
       "source": "Jooble"
     },
     {
-      "title": "Marketing Coordinator (REMOTE)",
-      "company": "The Diabetes Link",
+      "title": "Databricks QA Engineer (Remote, US)",
+      "company": "V4C.ai",
       "source": "Jooble"
     },
     {
-      "title": "Senior Lifecycle Marketing Manager",
-      "company": "Rare Candy",
+      "title": "Remote Medical Director, Inpatient Marketplace",
+      "company": "Centene",
       "source": "Jooble"
     },
     {
-      "title": "Staff Product Manager (Measurement)",
-      "company": "StackAdapt",
+      "title": "Ecommerce Product Catalog & Research Analyst",
+      "company": "Uvation",
       "source": "Jooble"
     },
     {
-      "title": "AI Creative Strategist",
-      "company": "IVP",
+      "title": "Information Security Engineer, Product",
+      "company": "Aptos",
       "source": "Jooble"
     },
     {
-      "title": "Manual QA Engineer",
-      "company": "Bright Vision Technologies",
+      "title": "Information Security Engineer",
+      "company": "Endava",
       "source": "Jooble"
     },
     {
-      "title": "Director, Integrated Marketing",
-      "company": "Precision Medicine Group",
+      "title": "AVP Information Technology",
+      "company": "Horace Mann",
       "source": "Jooble"
     },
     {
-      "title": "Director, Integrated Marketing",
-      "company": "Precision AQ",
+      "title": "Chief Information Officer",
+      "company": "campusworksinc",
       "source": "Jooble"
     },
     {
-      "title": "Senior Integrated Producer",
-      "company": "ICF",
+      "title": "Manager, Information Security",
+      "company": "Synack",
       "source": "Jooble"
     },
     {
-      "title": "Integrated Campaign Manager",
-      "company": "SentinelOne",
+      "title": "3D Information Designer",
+      "company": "welfarefootprint",
+      "source": "Jooble"
+    },
+    {
+      "title": "Information Security Architect",
+      "company": "Airship",
+      "source": "Jooble"
+    },
+    {
+      "title": "Senior Information Security Specialist",
+      "company": "Halcyon",
+      "source": "Jooble"
+    },
+    {
+      "title": "Associate Director, Medical Information",
+      "company": "Praxis Precision Medicines, Inc.",
+      "source": "Jooble"
+    },
+    {
+      "title": "Information Security Analyst",
+      "company": "Harvard University",
+      "source": "Jooble"
+    },
+    {
+      "title": "Information Systems Security Officer",
+      "company": "Vannevar",
+      "source": "Jooble"
+    },
+    {
+      "title": "Information Processing Clerk",
+      "company": "Jazz Imaging",
+      "source": "Jooble"
+    },
+    {
+      "title": "Medical Information Representative",
+      "company": "EVERSANA",
+      "source": "Jooble"
+    },
+    {
+      "title": "Senior Information Systems Engineer",
+      "company": "Cribl",
+      "source": "Jooble"
+    },
+    {
+      "title": "Software Engineer - Information Security",
+      "company": "AbbVie",
+      "source": "Jooble"
+    },
+    {
+      "title": "Information Systems Security Engineer",
+      "company": "Second-Front-Systems",
+      "source": "Jooble"
+    },
+    {
+      "title": "Senior Director, Information Security",
+      "company": "prompt",
+      "source": "Jooble"
+    },
+    {
+      "title": "Senior Information Security Engineer",
+      "company": "walrusfi",
       "source": "Jooble"
     }
   ],
-  "freshLast48h": 8,
-  "contract": 40,
+  "freshLast48h": 27,
+  "contract": 38,
   "modes": {
-    "writing": 38,
-    "reviewing": 57
+    "writing": 20,
+    "reviewing": 69
   },
-  "technical": 5,
+  "technical": 3,
   "industries": {
-    "Education & training": 7,
+    "Marketing & advertising": 14,
+    "AI training & data annotation": 12,
+    "Education & training": 8,
+    "Media & publishing": 7,
     "Legal": 5,
-    "Marketing & advertising": 5,
-    "Media & publishing": 4,
-    "Healthcare & life sciences": 4,
-    "Retail & e-commerce": 3,
-    "Software & technology": 3,
-    "Travel & hospitality": 3,
-    "Staffing & recruiting": 1,
+    "Manufacturing & logistics": 4,
+    "Healthcare & life sciences": 2,
+    "Software & technology": 1,
+    "Nonprofit & government": 1,
     "Finance & insurance": 1,
-    "AI training & data annotation": 1
+    "Travel & hospitality": 1,
+    "Real estate & construction": 1,
+    "Retail & e-commerce": 1
   },
   "sources": [
     {
@@ -541,8 +550,15 @@
       "id": "adzuna",
       "label": "Adzuna",
       "status": "ok",
-      "fetched": 175,
+      "fetched": 216,
       "warnings": [
+        "michigan-remote \"freelance proofreader\": 0 results (Adzuna reports 0 total matches)",
+        "michigan-remote \"contract editor\": 0 results (Adzuna reports 0 total matches)",
+        "michigan-remote \"editor\": 0 results (Adzuna reports 0 total matches)",
+        "michigan-remote \"content quality\": 0 results (Adzuna reports 0 total matches)",
+        "michigan-remote \"editorial quality\": 0 results (Adzuna reports 0 total matches)",
+        "michigan-remote \"content editor\": 0 results (Adzuna reports 0 total matches)",
+        "michigan-remote \"copy editor\": 0 results (Adzuna reports 0 total matches)",
         "michigan-remote \"copyediting\": 0 results (Adzuna reports 0 total matches)",
         "michigan-remote \"content reviewer\": 0 results (Adzuna reports 0 total matches)",
         "michigan-remote \"content auditor\": 0 results (Adzuna reports 0 total matches)",
@@ -552,22 +568,12 @@
         "michigan-remote \"digital editor\": 0 results (Adzuna reports 0 total matches)",
         "michigan-remote \"web content\": 0 results (Adzuna reports 0 total matches)",
         "michigan-remote \"digital content\": 0 results (Adzuna reports 0 total matches)",
-        "michigan-remote \"editorial operations\": 0 results (Adzuna reports 0 total matches)",
-        "michigan-remote \"product content\": 0 results (Adzuna reports 0 total matches)",
-        "michigan-remote \"catalog quality\": 0 results (Adzuna reports 0 total matches)",
-        "michigan-remote \"product information\": 0 results (Adzuna reports 0 total matches)",
-        "michigan-remote \"content specialist\": 0 results (Adzuna reports 0 total matches)",
-        "michigan-remote \"campaign quality\": 0 results (Adzuna reports 0 total matches)",
-        "michigan-remote \"marketing qa\": 0 results (Adzuna reports 0 total matches)",
-        "michigan-remote \"content integrity\": 0 results (Adzuna reports 0 total matches)",
+        "us-remote \"freelance proofreader\": 0 results (Adzuna reports 0 total matches)",
         "us-remote \"copyediting\": 0 results (Adzuna reports 0 total matches)",
         "us-remote \"content auditor\": 0 results (Adzuna reports 0 total matches)",
-        "us-remote \"quality editor\": 0 results (Adzuna reports 0 total matches)",
-        "us-remote \"catalog quality\": 0 results (Adzuna reports 0 total matches)",
-        "us-remote \"campaign quality\": 0 results (Adzuna reports 0 total matches)",
-        "us-remote \"marketing qa\": 0 results (Adzuna reports 0 total matches)"
+        "us-remote \"quality editor\": 0 results (Adzuna reports 0 total matches)"
       ],
-      "ms": 20472
+      "ms": 11548
     },
     {
       "id": "jooble",
@@ -575,25 +581,25 @@
       "status": "ok",
       "fetched": 200,
       "warnings": [],
-      "ms": 1992
+      "ms": 2433
     },
     {
       "id": "remotive",
       "label": "Remotive",
       "status": "ok",
-      "fetched": 720,
+      "fetched": 768,
       "warnings": [],
-      "ms": 2577
+      "ms": 1179
     },
     {
       "id": "weworkremotely",
       "label": "We Work Remotely",
       "status": "ok",
-      "fetched": 536,
+      "fetched": 572,
       "warnings": [
         "remote-marketing-jobs.rss: HTTP 301 Moved Permanently"
       ],
-      "ms": 3794
+      "ms": 4228
     },
     {
       "id": "himalayas",
@@ -601,15 +607,15 @@
       "status": "ok",
       "fetched": 240,
       "warnings": [],
-      "ms": 619
+      "ms": 468
     },
     {
       "id": "jobicy",
       "label": "Jobicy",
       "status": "ok",
-      "fetched": 479,
+      "fetched": 324,
       "warnings": [],
-      "ms": 6405
+      "ms": 5027
     },
     {
       "id": "remoteok",
@@ -617,7 +623,7 @@
       "status": "ok",
       "fetched": 100,
       "warnings": [],
-      "ms": 704
+      "ms": 406
     },
     {
       "id": "workingnomads",
@@ -625,7 +631,7 @@
       "status": "ok",
       "fetched": 36,
       "warnings": [],
-      "ms": 459
+      "ms": 80
     },
     {
       "id": "arbeitnow",
@@ -633,7 +639,7 @@
       "status": "ok",
       "fetched": 300,
       "warnings": [],
-      "ms": 289
+      "ms": 248
     }
   ]
 }
