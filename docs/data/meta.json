@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T08:55:39.188Z",
-  "durationMs": 24010,
+  "generatedAt": "2026-12-04T23:12:50.622Z",
+  "durationMs": 24320,
   "candidate": {
     "name": "Emily Griffioen",
     "headline": "Content & editorial QA — 10 years reviewing customer-facing marketing content",
@@ -148,66 +148,216 @@
     "maxAgeDays": 60
   },
   "counts": {
-    "fetched": 2946,
-    "unique": 1807,
-    "published": 99,
+    "fetched": 2751,
+    "unique": 1665,
+    "published": 96,
     "dropped": {
-      "location": 593,
+      "location": 575,
       "stale": 0,
-      "noTermMatch": 1115
+      "noTermMatch": 994
     }
   },
   "terms": {
-    "email marketing specialist": 37,
-    "editor": 16,
-    "content specialist": 9,
+    "editor": 35,
+    "copy editor": 9,
     "content reviewer": 8,
-    "content writer": 3,
-    "qa analyst": 3,
-    "quality assurance analyst": 2,
-    "content designer": 2,
-    "quality analyst": 2,
-    "content auditor": 2,
-    "content operations manager": 1,
-    "technical writer": 1,
-    "copywriter": 1,
-    "freelance writer": 1,
-    "quality assurance specialist": 1,
-    "staff writer": 1,
-    "proposal writer": 1,
+    "proofreader": 7,
+    "content editor": 5,
+    "copywriter": 5,
+    "content specialist": 4,
+    "content auditor": 3,
+    "content writer": 2,
+    "editorial qa": 2,
+    "editorial quality": 2,
     "managing editor": 1,
+    "content operations manager": 1,
+    "editorial assistant": 1,
+    "digital content specialist": 1,
+    "editorial manager": 1,
+    "freelance writer": 1,
+    "email marketing specialist": 1,
+    "content designer": 1,
+    "technical writer": 1,
+    "qa specialist": 1,
+    "editorial specialist": 1,
     "curriculum developer": 1,
-    "content marketing specialist": 1,
-    "documentation specialist": 1,
-    "e-commerce content specialist": 1,
-    "content producer": 1,
-    "content operations": 1,
-    "content quality": 1
+    "quality specialist": 1,
+    "editorial qa specialist": 1
   },
   "matchedIn": {
-    "title": 95,
-    "tags": 2,
-    "description": 2
+    "title": 91,
+    "tags": 1,
+    "description": 4
   },
   "unmatched": [
     {
-      "title": "French Bilingual Product Quality Assurance Agent (Remote - Michigan)",
-      "company": "Morley",
+      "title": "Photo and Visual Editors - Remote",
+      "company": "YO AI Labs",
       "source": "Adzuna"
     },
     {
-      "title": "Automated Test Engineer",
-      "company": "Eliassen Group",
+      "title": "Director, Editorial Remote (New York)",
+      "company": "Jobgether",
       "source": "Adzuna"
     },
     {
-      "title": "Director, Medical Information, Content & Review (U.S. Remote)",
-      "company": "ADC Therapeutics",
+      "title": "Editorial Director - Remote",
+      "company": "AHIMA",
+      "source": "Adzuna"
+    },
+    {
+      "title": "Graphic Design & Editorial Expert - Remote",
+      "company": "YO HR Consultancy",
+      "source": "Adzuna"
+    },
+    {
+      "title": "Editorial Design Expert - Remote",
+      "company": "YO AI Labs",
+      "source": "Adzuna"
+    },
+    {
+      "title": "Graphic and Editorial Design Expert - Remote",
+      "company": "YO AI Labs",
+      "source": "Adzuna"
+    },
+    {
+      "title": "Graphic and Editorial Design Expert, Remote",
+      "company": "Xperteez Technology",
+      "source": "Adzuna"
+    },
+    {
+      "title": "Science Storytelling, Editorial Senior Director Remote (Philadelphia)",
+      "company": "Jobgether",
+      "source": "Adzuna"
+    },
+    {
+      "title": "Science Storytelling, Editorial Senior Director Remote (Atlanta)",
+      "company": "Jobgether",
+      "source": "Adzuna"
+    },
+    {
+      "title": "Science Storytelling, Editorial Senior Director Remote (New York)",
+      "company": "Jobgether",
+      "source": "Adzuna"
+    },
+    {
+      "title": "Science Storytelling, Editorial Senior Director Remote (San Francisco Bay Area)",
+      "company": "Jobgether",
+      "source": "Adzuna"
+    },
+    {
+      "title": "Editorial Director",
+      "company": "WeVote",
+      "source": "Adzuna"
+    },
+    {
+      "title": "Reporters & Correspondents | Remote - Contract",
+      "company": "Xperteez Technology",
+      "source": "Adzuna"
+    },
+    {
+      "title": "Remote",
+      "company": "24-MAG",
+      "source": "Adzuna"
+    },
+    {
+      "title": "Freelance English into Mongolian - Technical Marketing - Remote (Chicago)",
+      "company": "Jobgether",
+      "source": "Adzuna"
+    },
+    {
+      "title": "Freelance English into Mongolian - Technical Marketing - Remote (Portland)",
+      "company": "Jobgether",
+      "source": "Adzuna"
+    },
+    {
+      "title": "Freelance English into Mongolian - Technical Marketing - Remote (Los Angeles)",
+      "company": "Jobgether",
+      "source": "Adzuna"
+    },
+    {
+      "title": "Freelance English into Mongolian - Technical Marketing - Remote (Miami)",
+      "company": "Jobgether",
+      "source": "Adzuna"
+    },
+    {
+      "title": "Freelance English into Mongolian - Technical Marketing - Remote (Boston)",
+      "company": "Jobgether",
+      "source": "Adzuna"
+    },
+    {
+      "title": "Freelance English into Mongolian - Technical Marketing - Remote (Denver)",
+      "company": "Jobgether",
+      "source": "Adzuna"
+    },
+    {
+      "title": "Freelance English into Mongolian - Technical Marketing - Remote (Austin)",
+      "company": "Jobgether",
+      "source": "Adzuna"
+    },
+    {
+      "title": "Freelance English into Mongolian - Technical Marketing - Remote (Raleigh)",
+      "company": "Jobgether",
+      "source": "Adzuna"
+    },
+    {
+      "title": "Freelance English into Mongolian - Technical Marketing - Remote (Seattle)",
+      "company": "Jobgether",
+      "source": "Adzuna"
+    },
+    {
+      "title": "Freelance English into Mongolian - Technical Marketing - Remote (Dallas)",
+      "company": "Jobgether",
+      "source": "Adzuna"
+    },
+    {
+      "title": "Freelance English into Mongolian - Technical Marketing - Remote (San Francisco Bay Area)",
+      "company": "Jobgether",
+      "source": "Adzuna"
+    },
+    {
+      "title": "Freelance English into Mongolian - Technical Marketing - Remote (Philadelphia)",
+      "company": "Jobgether",
+      "source": "Adzuna"
+    },
+    {
+      "title": "Freelance English into Mongolian - Technical Marketing - Remote (Indianapolis)",
+      "company": "Jobgether",
+      "source": "Adzuna"
+    },
+    {
+      "title": "Freelance English into Mongolian - Technical Marketing - Remote (Washington)",
+      "company": "Jobgether",
+      "source": "Adzuna"
+    },
+    {
+      "title": "Freelance English into Mongolian - Technical Marketing - Remote (Phoenix)",
+      "company": "Jobgether",
+      "source": "Adzuna"
+    },
+    {
+      "title": "Freelance English into Mongolian - Technical Marketing - Remote (San Diego)",
+      "company": "Jobgether",
+      "source": "Adzuna"
+    },
+    {
+      "title": "Freelance English into Mongolian - Technical Marketing - Remote (New York)",
+      "company": "Jobgether",
       "source": "Adzuna"
     },
     {
       "title": "Lawyer - Remote, Contract",
       "company": "Xperteez Technology",
+      "source": "Adzuna"
+    },
+    {
+      "title": "Communications Specialist – Education & Research",
+      "company": "Hire Digital",
+      "source": "Adzuna"
+    },
+    {
+      "title": "Director, Medical Information, Content & Review (U.S. Remote)",
+      "company": "ADC Therapeutics",
       "source": "Adzuna"
     },
     {
@@ -221,253 +371,78 @@
       "source": "Adzuna"
     },
     {
-      "title": "Web Content Manager",
-      "company": "The Steve Fund",
-      "source": "Adzuna"
-    },
-    {
-      "title": "Senior Broadcast Production Specialist",
-      "company": "University of North Carolina System",
-      "source": "Adzuna"
-    },
-    {
-      "title": "Pharmaceutical Sales - Neuroscience Hospital Specialist - Bakersfield, CA",
-      "company": "Otsuka",
-      "source": "Adzuna"
-    },
-    {
-      "title": "Executive Sales Director, Precision Oncology (Great Midwest)",
-      "company": "Quest Diagnostics",
-      "source": "Adzuna"
-    },
-    {
-      "title": "Director, Newsletter & Email Marketing (REMOTE)",
-      "company": "BenefitHub",
-      "source": "Adzuna"
-    },
-    {
-      "title": "Remote Email Marketing Campaign Contractor – Call Now (405) 801-9601 Long Beach, CA",
-      "company": "Transportation Hiring Hub",
-      "source": "Adzuna"
-    },
-    {
-      "title": "Remote Business Email Marketing Agent – Nationwide – Call Now (405) 801-9601 San Diego, CA",
-      "company": "Transportation Hiring Hub",
-      "source": "Adzuna"
-    },
-    {
-      "title": "Marketing Email Preference Clerk",
-      "company": "HRS Talent Solutions",
-      "source": "Adzuna"
-    },
-    {
-      "title": "Remote Data Entry & Email Marketing Contractor – Call Now (405) 801-9601 Phoenix, AZ",
-      "company": "Transportation Hiring Hub",
-      "source": "Adzuna"
-    },
-    {
-      "title": "Remote Data Entry & Email Marketing Contractor – Call Now (405) 801-9601 Minneapolis, MN",
-      "company": "Transportation Hiring Hub",
-      "source": "Adzuna"
-    },
-    {
-      "title": "Remote Data Entry & Email Marketing Contractor – Call Now (405) 801-9601 San Diego, CA",
-      "company": "Transportation Hiring Hub",
-      "source": "Adzuna"
-    },
-    {
-      "title": "Marketing Email List Administration Assistant",
-      "company": "HRS Talent Solutions",
-      "source": "Adzuna"
-    },
-    {
-      "title": "Remote Marketing Support & Data Entry Agent – Call Now (405) 801-9601 Omaha, NE",
-      "company": "Transportation Hiring Hub",
-      "source": "Adzuna"
-    },
-    {
-      "title": "Work From Home Research & Email Marketing Agent – Call Now (405) 801-9601 Seattle, WA",
-      "company": "Transportation Hiring Hub",
-      "source": "Adzuna"
-    },
-    {
-      "title": "Work From Home Email Outreach Specialist – Call Now (405) 801-9601 Austin, TX",
-      "company": "Transportation Hiring Hub",
-      "source": "Adzuna"
-    },
-    {
-      "title": "Remote Email Campaign Assistant – Flexible Schedule – Call Now (405) 801-9601 Fresno, CA",
-      "company": "Transportation Hiring Hub",
-      "source": "Adzuna"
-    },
-    {
-      "title": "Remote Contact Form Filler & Data Entry Specialist – Call Now (405) 801-9601 Milwaukee, WI",
-      "company": "Transportation Hiring Hub",
-      "source": "Adzuna"
-    },
-    {
-      "title": "Work From Home Marketing Data Entry Agent – Call Now (405) 801-9601 Arlington, VA",
-      "company": "Transportation Hiring Hub",
-      "source": "Adzuna"
-    },
-    {
-      "title": "Online Marketing Research & Data Entry Specialist – Call Now (405) 801-9601 Arlington, VA",
-      "company": "Transportation Hiring Hub",
-      "source": "Adzuna"
-    },
-    {
-      "title": "Work From Home Email Campaign Specialist – Call Now (405) 801-9601 Tucson, AZ",
-      "company": "Transportation Hiring Hub",
-      "source": "Adzuna"
-    },
-    {
-      "title": "Remote Email Campaign & Data Entry Specialist – Call Now (405) 801-9601 Mesa, AZ",
-      "company": "Transportation Hiring Hub",
-      "source": "Adzuna"
-    },
-    {
-      "title": "Senior Professional Quality Assurance - Remote US",
-      "company": "Gainwell Technologies LLC",
-      "source": "Adzuna"
-    },
-    {
-      "title": "Quality Assurance Engineer (Remote)",
-      "company": "Troy Web Consulting",
-      "source": "Adzuna"
-    },
-    {
-      "title": "Nurse Practitioner, ACCESS Program (Part Time) - California",
-      "company": "Withings",
-      "source": "Adzuna"
-    },
-    {
-      "title": "Email Marketing Coordinator",
-      "company": "Align Strategic LLC",
+      "title": "Editorial Intern",
+      "company": "AccuWeather Careers",
       "source": "Jooble"
     },
     {
-      "title": "Email Marketing Manager - REMOTE is OK",
-      "company": "3 Little Birds Interactive",
+      "title": "Editorial Strategist",
+      "company": "omniscient",
       "source": "Jooble"
     },
     {
-      "title": "Email Marketing Manager - Remote",
-      "company": "CaptionCall by Sorenson",
+      "title": "Brand & Editorial Marketer",
+      "company": "tldr.tech",
       "source": "Jooble"
     },
     {
-      "title": "Remote Email Marketing & Lifecycle Associate",
-      "company": "Kiva",
-      "source": "Jooble"
-    },
-    {
-      "title": "Remote Email Marketing Associate — Lifecycle & Growth",
-      "company": "Kiva.org",
-      "source": "Jooble"
-    },
-    {
-      "title": "Email Marketing Associate — Remote & Lifecycle Growth",
-      "company": "Kiva.org",
-      "source": "Jooble"
-    },
-    {
-      "title": "Remote Programmatic Coordinator: Campaigns & Optimization",
-      "company": "AXM (Ars X Machina)",
-      "source": "Jooble"
-    },
-    {
-      "title": "QA Associate",
-      "company": "Wisepath Group",
-      "source": "Jooble"
-    },
-    {
-      "title": "Demand Generation Campaign Manager",
-      "company": "Virtual Vocations Inc",
-      "source": "Jooble"
-    },
-    {
-      "title": "Remote B2B Marketing Coordinator - Campaigns & Demand Gen",
-      "company": "MyComputerCareer",
-      "source": "Jooble"
-    },
-    {
-      "title": "Influencer Marketing Campaign Coordinator - Remote",
-      "company": "Gondola",
-      "source": "Jooble"
-    },
-    {
-      "title": "Marketing Coordinator (REMOTE)",
-      "company": "The Diabetes Link",
-      "source": "Jooble"
-    },
-    {
-      "title": "Senior Lifecycle Marketing Manager",
-      "company": "Rare Candy",
-      "source": "Jooble"
-    },
-    {
-      "title": "Marketing Campaign Manager",
-      "company": "UserTesting",
-      "source": "Jooble"
-    },
-    {
-      "title": "QA Lead",
-      "company": "Virtual Vocations Inc",
-      "source": "Jooble"
-    },
-    {
-      "title": "Integrated Designer (German/English Fluent)New",
-      "company": "OliverPlus",
-      "source": "Jooble"
-    },
-    {
-      "title": "Manager, Digital Content Integration, Sales",
-      "company": "EBSCO",
-      "source": "Jooble"
-    },
-    {
-      "title": "Integrated Campaigns Manager",
-      "company": "IRIS",
-      "source": "Jooble"
-    },
-    {
-      "title": "Director, Integrated Marketing",
-      "company": "Precision AQ",
-      "source": "Jooble"
-    },
-    {
-      "title": "Director, Integrated Marketing",
-      "company": "True Anomaly",
-      "source": "Jooble"
-    },
-    {
-      "title": "Director of Integrated Marketing",
-      "company": "Virtual Vocations Inc",
-      "source": "Jooble"
-    },
-    {
-      "title": "Accounts Payable Specialist (Remote)",
-      "company": "Forbes Advisor",
-      "source": "Jooble"
-    },
-    {
-      "title": "NGSS Assessment Item Writer — Remote Contractor",
-      "company": "WestEd",
-      "source": "Jooble"
-    },
-    {
-      "title": "Director, Learning & Development Remote (Los Angeles)",
+      "title": "Science Storytelling, Editorial Senior Director",
       "company": "Jobgether",
       "source": "Jooble"
     },
     {
-      "title": "(USA) Manager, Learning And Development",
-      "company": "Walmart Inc.",
+      "title": "Graphic and Editorial Design Expert",
+      "company": "AuraOne Human Data",
       "source": "Jooble"
     },
     {
-      "title": "Learning Operations Manager",
-      "company": "Amgen",
+      "title": "Editorial Event Producer - Contract Opportunity",
+      "company": "Semafor",
+      "source": "Jooble"
+    },
+    {
+      "title": "Director, Head of Editorial & Content",
+      "company": "Agility Robotics",
+      "source": "Jooble"
+    },
+    {
+      "title": "Graphic and Editorial Design Expert",
+      "company": "micro1",
+      "source": "Jooble"
+    },
+    {
+      "title": "Editorial Director, Brand & Creative Partnerships",
+      "company": "Stripe",
+      "source": "Jooble"
+    },
+    {
+      "title": "Editorial Art & Design Freelance - Open Application",
+      "company": "Apartment Therapy Media",
+      "source": "Jooble"
+    },
+    {
+      "title": "Editorial Director",
+      "company": "Public Library of Science",
+      "source": "Jooble"
+    },
+    {
+      "title": "Editorial and Media Practice Reviewer",
+      "company": "AuraOne Human Data",
+      "source": "Jooble"
+    },
+    {
+      "title": "Digital Publisher",
+      "company": "Virtual Vocations Inc",
+      "source": "Jooble"
+    },
+    {
+      "title": "Remote Content Marketing Strategist",
+      "company": "EMarketing Stars",
+      "source": "Jooble"
+    },
+    {
+      "title": "Editorial Director",
+      "company": "Virtual Vocations Inc",
       "source": "Jooble"
     },
     {
@@ -489,30 +464,51 @@
       "title": "Content Creator - YouTube",
       "company": "Metics Media",
       "source": "Remotive"
+    },
+    {
+      "title": "Remote Office Assistant",
+      "company": "Coalition Technologies",
+      "source": "Remotive"
+    },
+    {
+      "title": "Senior Data Engineer",
+      "company": "Lemon.io",
+      "source": "Remotive"
+    },
+    {
+      "title": "Customer Service Representative",
+      "company": "ShyftOff",
+      "source": "Remotive"
+    },
+    {
+      "title": "Senior React Full-stack Developer",
+      "company": "Lemon.io",
+      "source": "Remotive"
+    },
+    {
+      "title": "Inside Sales Contractor",
+      "company": "Credit Wellness, LLC",
+      "source": "Remotive"
     }
   ],
-  "freshLast48h": 40,
-  "contract": 58,
+  "freshLast48h": 29,
+  "contract": 49,
   "modes": {
-    "writing": 50,
-    "reviewing": 49
+    "writing": 13,
+    "reviewing": 83
   },
-  "technical": 3,
+  "technical": 0,
   "industries": {
-    "Marketing & advertising": 8,
+    "Marketing & advertising": 14,
     "Education & training": 8,
     "Legal": 5,
-    "Healthcare & life sciences": 5,
+    "AI training & data annotation": 5,
+    "Healthcare & life sciences": 4,
     "Media & publishing": 4,
-    "Manufacturing & logistics": 3,
-    "AI training & data annotation": 3,
-    "Travel & hospitality": 3,
     "Nonprofit & government": 2,
-    "Finance & insurance": 2,
+    "Manufacturing & logistics": 2,
     "Retail & e-commerce": 2,
-    "Staffing & recruiting": 1,
-    "Real estate & construction": 1,
-    "Software & technology": 1
+    "Real estate & construction": 1
   },
   "sources": [
     {
@@ -547,32 +543,33 @@
       "id": "adzuna",
       "label": "Adzuna",
       "status": "ok",
-      "fetched": 178,
+      "fetched": 185,
       "warnings": [
+        "michigan-remote \"content audit\": 0 results (Adzuna reports 0 total matches)",
+        "michigan-remote \"assessment editor\": 0 results (Adzuna reports 0 total matches)",
+        "michigan-remote \"learning content\": 0 results (Adzuna reports 0 total matches)",
+        "michigan-remote \"curriculum editor\": 0 results (Adzuna reports 0 total matches)",
+        "michigan-remote \"freelance editor\": 0 results (Adzuna reports 0 total matches)",
+        "michigan-remote \"freelance proofreader\": 0 results (Adzuna reports 0 total matches)",
+        "michigan-remote \"contract editor\": 0 results (Adzuna reports 0 total matches)",
+        "michigan-remote \"editor\": 0 results (Adzuna reports 0 total matches)",
+        "michigan-remote \"editorial\": 0 results (Adzuna reports 0 total matches)",
+        "michigan-remote \"content quality\": 0 results (Adzuna reports 0 total matches)",
+        "michigan-remote \"editorial quality\": 0 results (Adzuna reports 0 total matches)",
+        "michigan-remote \"content editor\": 0 results (Adzuna reports 0 total matches)",
+        "michigan-remote \"copy editor\": 0 results (Adzuna reports 0 total matches)",
         "michigan-remote \"copyediting\": 0 results (Adzuna reports 0 total matches)",
         "michigan-remote \"content reviewer\": 0 results (Adzuna reports 0 total matches)",
         "michigan-remote \"content auditor\": 0 results (Adzuna reports 0 total matches)",
         "michigan-remote \"quality editor\": 0 results (Adzuna reports 0 total matches)",
         "michigan-remote \"editorial specialist\": 0 results (Adzuna reports 0 total matches)",
-        "michigan-remote \"production editor\": 0 results (Adzuna reports 0 total matches)",
-        "michigan-remote \"digital editor\": 0 results (Adzuna reports 0 total matches)",
-        "michigan-remote \"web content\": 0 results (Adzuna reports 0 total matches)",
-        "michigan-remote \"digital content\": 0 results (Adzuna reports 0 total matches)",
-        "michigan-remote \"editorial operations\": 0 results (Adzuna reports 0 total matches)",
-        "michigan-remote \"product content\": 0 results (Adzuna reports 0 total matches)",
-        "michigan-remote \"catalog quality\": 0 results (Adzuna reports 0 total matches)",
-        "michigan-remote \"product information\": 0 results (Adzuna reports 0 total matches)",
-        "michigan-remote \"content specialist\": 0 results (Adzuna reports 0 total matches)",
-        "michigan-remote \"campaign quality\": 0 results (Adzuna reports 0 total matches)",
-        "michigan-remote \"marketing qa\": 0 results (Adzuna reports 0 total matches)",
-        "michigan-remote \"content integrity\": 0 results (Adzuna reports 0 total matches)",
-        "us-remote \"quality editor\": 0 results (Adzuna reports 0 total matches)",
-        "us-remote \"production editor\": 0 results (Adzuna reports 0 total matches)",
-        "us-remote \"catalog quality\": 0 results (Adzuna reports 0 total matches)",
-        "us-remote \"campaign quality\": 0 results (Adzuna reports 0 total matches)",
-        "us-remote \"marketing qa\": 0 results (Adzuna reports 0 total matches)"
+        "us-remote \"content audit\": 0 results (Adzuna reports 0 total matches)",
+        "us-remote \"assessment editor\": 0 results (Adzuna reports 0 total matches)",
+        "us-remote \"curriculum editor\": 0 results (Adzuna reports 0 total matches)",
+        "us-remote \"freelance proofreader\": 0 results (Adzuna reports 0 total matches)",
+        "us-remote \"quality editor\": 0 results (Adzuna reports 0 total matches)"
       ],
-      "ms": 10827
+      "ms": 5634
     },
     {
       "id": "jooble",
@@ -580,25 +577,25 @@
       "status": "ok",
       "fetched": 200,
       "warnings": [],
-      "ms": 2433
+      "ms": 4033
     },
     {
       "id": "remotive",
       "label": "Remotive",
       "status": "ok",
-      "fetched": 720,
+      "fetched": 768,
       "warnings": [],
-      "ms": 1451
+      "ms": 1330
     },
     {
       "id": "weworkremotely",
       "label": "We Work Remotely",
       "status": "ok",
-      "fetched": 637,
+      "fetched": 660,
       "warnings": [
         "remote-marketing-jobs.rss: HTTP 301 Moved Permanently"
       ],
-      "ms": 2104
+      "ms": 4546
     },
     {
       "id": "himalayas",
@@ -606,15 +603,15 @@
       "status": "ok",
       "fetched": 240,
       "warnings": [],
-      "ms": 390
+      "ms": 420
     },
     {
       "id": "jobicy",
       "label": "Jobicy",
       "status": "ok",
-      "fetched": 534,
+      "fetched": 264,
       "warnings": [],
-      "ms": 4762
+      "ms": 6142
     },
     {
       "id": "remoteok",
@@ -622,15 +619,15 @@
       "status": "ok",
       "fetched": 100,
       "warnings": [],
-      "ms": 581
+      "ms": 583
     },
     {
       "id": "workingnomads",
       "label": "Working Nomads",
       "status": "ok",
-      "fetched": 39,
+      "fetched": 38,
       "warnings": [],
-      "ms": 239
+      "ms": 568
     },
     {
       "id": "arbeitnow",
@@ -638,7 +635,7 @@
       "status": "ok",
       "fetched": 300,
       "warnings": [],
-      "ms": 293
+      "ms": 210
     }
   ]
 }
