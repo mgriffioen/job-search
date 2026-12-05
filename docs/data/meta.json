@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T15:30:57.768Z",
-  "durationMs": 25614,
+  "generatedAt": "2026-12-05T22:41:27.262Z",
+  "durationMs": 23496,
   "candidate": {
     "name": "Emily Griffioen",
     "headline": "Content & editorial QA — 10 years reviewing customer-facing marketing content",
@@ -148,33 +148,34 @@
     "maxAgeDays": 60
   },
   "counts": {
-    "fetched": 2831,
-    "unique": 1687,
-    "published": 75,
+    "fetched": 2834,
+    "unique": 1681,
+    "published": 76,
     "dropped": {
-      "location": 597,
+      "location": 565,
       "stale": 0,
-      "noTermMatch": 1015
+      "noTermMatch": 1040
     }
   },
   "terms": {
-    "editor": 25,
+    "editor": 24,
     "content specialist": 6,
     "content reviewer": 6,
-    "quality assurance analyst": 3,
+    "qa analyst": 4,
     "email marketing specialist": 3,
     "content writer": 3,
     "proofreader": 3,
-    "qa analyst": 3,
+    "content producer": 3,
     "content auditor": 3,
-    "quality analyst": 2,
-    "content producer": 2,
+    "quality assurance analyst": 2,
+    "catalog specialist": 2,
     "copy editor": 2,
     "content operations": 2,
     "web content specialist": 1,
     "content operations manager": 1,
     "digital content specialist": 1,
-    "catalog specialist": 1,
+    "content marketing specialist": 1,
+    "quality analyst": 1,
     "editorial manager": 1,
     "content designer": 1,
     "copywriter": 1,
@@ -185,8 +186,8 @@
     "content quality": 1
   },
   "matchedIn": {
-    "title": 72,
-    "tags": 1,
+    "title": 74,
+    "tags": 0,
     "description": 2
   },
   "unmatched": [
@@ -436,8 +437,18 @@
       "source": "Jooble"
     },
     {
+      "title": "Manager, Information Security",
+      "company": "Synack",
+      "source": "Jooble"
+    },
+    {
       "title": "Information Security Engineer",
       "company": "ConsumerAffairs",
+      "source": "Jooble"
+    },
+    {
+      "title": "Information Security Engineer",
+      "company": "Endava",
       "source": "Jooble"
     },
     {
@@ -451,33 +462,18 @@
       "source": "Jooble"
     },
     {
-      "title": "Manager, Information Security",
-      "company": "Synack",
-      "source": "Jooble"
-    },
-    {
-      "title": "Information Security Engineer",
-      "company": "Endava",
-      "source": "Jooble"
-    },
-    {
-      "title": "Staff Information Security Engineer",
-      "company": "Serverobotics",
-      "source": "Jooble"
-    },
-    {
-      "title": "Associate Director, Medical Information",
-      "company": "Praxis Precision Medicines, Inc.",
-      "source": "Jooble"
-    },
-    {
-      "title": "Project Information Specialist I",
-      "company": "AECOM",
+      "title": "Chief Information Security Officer",
+      "company": "TiDB",
       "source": "Jooble"
     },
     {
       "title": "Chief Information Officer",
       "company": "campusworksinc",
+      "source": "Jooble"
+    },
+    {
+      "title": "3D Information Designer",
+      "company": "welfarefootprint",
       "source": "Jooble"
     },
     {
@@ -489,13 +485,18 @@
       "title": "Information Assurance Security ISSO",
       "company": "Accenture Federal Services",
       "source": "Jooble"
+    },
+    {
+      "title": "Information Security Analyst",
+      "company": "Harvard University",
+      "source": "Jooble"
     }
   ],
-  "freshLast48h": 14,
-  "contract": 35,
+  "freshLast48h": 13,
+  "contract": 33,
   "modes": {
-    "writing": 12,
-    "reviewing": 63
+    "writing": 14,
+    "reviewing": 62
   },
   "technical": 2,
   "industries": {
@@ -503,13 +504,13 @@
     "Education & training": 6,
     "Media & publishing": 5,
     "AI training & data annotation": 4,
-    "Healthcare & life sciences": 3,
     "Legal": 3,
+    "Healthcare & life sciences": 3,
+    "Finance & insurance": 3,
     "Retail & e-commerce": 2,
     "Manufacturing & logistics": 2,
     "Nonprofit & government": 1,
-    "Real estate & construction": 1,
-    "Finance & insurance": 1
+    "Real estate & construction": 1
   },
   "sources": [
     {
@@ -538,13 +539,13 @@
         "reserve": 12,
         "reason": "188 spendable across ~1 runs left — full budget available"
       },
-      "ms": 1
+      "ms": 0
     },
     {
       "id": "adzuna",
       "label": "Adzuna",
       "status": "ok",
-      "fetched": 211,
+      "fetched": 210,
       "warnings": [
         "michigan-remote \"freelance proofreader\": 0 results (Adzuna reports 0 total matches)",
         "michigan-remote \"contract editor\": 0 results (Adzuna reports 0 total matches)",
@@ -567,7 +568,7 @@
         "us-remote \"quality editor\": 0 results (Adzuna reports 0 total matches)",
         "us-remote \"production editor\": 0 results (Adzuna reports 0 total matches)"
       ],
-      "ms": 9374
+      "ms": 8148
     },
     {
       "id": "jooble",
@@ -575,7 +576,7 @@
       "status": "ok",
       "fetched": 200,
       "warnings": [],
-      "ms": 2303
+      "ms": 1990
     },
     {
       "id": "remotive",
@@ -583,17 +584,17 @@
       "status": "ok",
       "fetched": 720,
       "warnings": [],
-      "ms": 2281
+      "ms": 1826
     },
     {
       "id": "weworkremotely",
       "label": "We Work Remotely",
       "status": "ok",
-      "fetched": 656,
+      "fetched": 658,
       "warnings": [
         "remote-marketing-jobs.rss: HTTP 301 Moved Permanently"
       ],
-      "ms": 2934
+      "ms": 3017
     },
     {
       "id": "himalayas",
@@ -601,15 +602,15 @@
       "status": "ok",
       "fetched": 240,
       "warnings": [],
-      "ms": 657
+      "ms": 815
     },
     {
       "id": "jobicy",
       "label": "Jobicy",
       "status": "ok",
-      "fetched": 372,
+      "fetched": 374,
       "warnings": [],
-      "ms": 5491
+      "ms": 5389
     },
     {
       "id": "remoteok",
@@ -617,7 +618,7 @@
       "status": "ok",
       "fetched": 99,
       "warnings": [],
-      "ms": 703
+      "ms": 560
     },
     {
       "id": "workingnomads",
@@ -625,7 +626,7 @@
       "status": "ok",
       "fetched": 37,
       "warnings": [],
-      "ms": 439
+      "ms": 357
     },
     {
       "id": "arbeitnow",
@@ -633,7 +634,7 @@
       "status": "ok",
       "fetched": 300,
       "warnings": [],
-      "ms": 352
+      "ms": 328
     }
   ]
 }
