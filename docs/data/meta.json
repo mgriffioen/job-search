@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T15:34:26.646Z",
-  "durationMs": 25422,
+  "generatedAt": "2026-12-06T22:45:38.989Z",
+  "durationMs": 26282,
   "candidate": {
     "name": "Emily Griffioen",
     "headline": "Content & editorial QA — 10 years reviewing customer-facing marketing content",
@@ -148,50 +148,53 @@
     "maxAgeDays": 60
   },
   "counts": {
-    "fetched": 2832,
-    "unique": 1751,
-    "published": 93,
+    "fetched": 2840,
+    "unique": 1689,
+    "published": 101,
     "dropped": {
-      "location": 596,
-      "stale": 2,
-      "noTermMatch": 1060
+      "location": 556,
+      "stale": 1,
+      "noTermMatch": 1031
     }
   },
   "terms": {
     "content reviewer": 16,
     "content specialist": 10,
-    "copy editor": 8,
-    "editor": 8,
-    "proofreader": 7,
+    "copy editor": 9,
+    "proofreader": 8,
     "content writer": 7,
-    "content editor": 4,
+    "editor": 7,
+    "content editor": 5,
     "content operations": 4,
+    "content designer": 3,
     "content auditor": 3,
     "editorial specialist": 3,
+    "freelance writer": 2,
     "content producer": 2,
-    "content designer": 2,
     "copywriter": 2,
     "editorial qa": 2,
+    "content quality": 2,
     "content developer": 1,
     "web content specialist": 1,
-    "freelance writer": 1,
     "content operations manager": 1,
     "associate editor": 1,
     "digital content specialist": 1,
     "content marketing specialist": 1,
+    "documentation specialist": 1,
     "email marketing specialist": 1,
+    "qa specialist": 1,
     "editorial coordinator": 1,
+    "quality analyst": 1,
     "assistant editor": 1,
     "curriculum developer": 1,
     "e-commerce content specialist": 1,
-    "managing editor": 1,
-    "editorial qa specialist": 1,
-    "content quality": 1
+    "copyediting specialist": 1,
+    "editorial qa specialist": 1
   },
   "matchedIn": {
-    "title": 88,
+    "title": 95,
     "tags": 1,
-    "description": 4
+    "description": 5
   },
   "unmatched": [
     {
@@ -370,8 +373,8 @@
       "source": "Jooble"
     },
     {
-      "title": "Technical Advisor (Remote, US Based)",
-      "company": "Liquibase",
+      "title": "Spring 2027 Digital Marketing Intern - Remote",
+      "company": "Dominium",
       "source": "Jooble"
     },
     {
@@ -392,11 +395,6 @@
     {
       "title": "Sr IT Auditor I",
       "company": "Assurant",
-      "source": "Jooble"
-    },
-    {
-      "title": "Senior Demand Specialist, Life360 Ads",
-      "company": "Life360",
       "source": "Jooble"
     },
     {
@@ -455,66 +453,71 @@
       "source": "Remotive"
     },
     {
-      "title": "Technical Support Engineer",
-      "company": "Franklin Electric",
+      "title": "Product Marketing Operations Manager | Spain | Remote",
+      "company": "Grafana Labs",
       "source": "We Work Remotely"
     },
     {
-      "title": "Forward Deployed Engineer",
-      "company": "Intermedia",
+      "title": "Product Marketing Operations Manager | Ireland | Remote",
+      "company": "Grafana Labs",
       "source": "We Work Remotely"
     },
     {
-      "title": "Onboarding Engineer",
-      "company": "Portnox",
+      "title": "Senior Product Designer, Growth",
+      "company": "Upstart",
       "source": "We Work Remotely"
     },
     {
-      "title": "Solutions Engineer",
-      "company": "CARTO",
+      "title": "Senior Manager, Whole Loan Trading & First-Line Model Governance",
+      "company": "Upstart",
       "source": "We Work Remotely"
     },
     {
-      "title": "Fund Accountant",
-      "company": "FinStrat Management",
+      "title": "Senior Forward Deployed Engineer (AI Enablement)",
+      "company": "Reddit",
       "source": "We Work Remotely"
     },
     {
-      "title": "Fund Accounting Manager",
-      "company": "FinStrat Management",
+      "title": "Senior Director of Design, Search & Feeds",
+      "company": "Reddit",
       "source": "We Work Remotely"
     },
     {
-      "title": "Senior DevSecOps Integration Engineer (Remote Opportunity)",
-      "company": "VetsEZ",
+      "title": "Sales Compensation Manager",
+      "company": "Twilio",
       "source": "We Work Remotely"
     },
     {
-      "title": "Chief Technology Officer (CTO), Healthcare AI Platform",
-      "company": "Urrly",
+      "title": "Principal, Product Manager ( L5)",
+      "company": "Twilio",
+      "source": "We Work Remotely"
+    },
+    {
+      "title": "Principal Sales Engineer - France",
+      "company": "Zscaler",
       "source": "We Work Remotely"
     }
   ],
-  "freshLast48h": 15,
+  "freshLast48h": 20,
   "contract": 36,
   "modes": {
-    "writing": 19,
-    "reviewing": 74
+    "writing": 21,
+    "reviewing": 80
   },
   "technical": 3,
   "industries": {
-    "Marketing & advertising": 12,
-    "Education & training": 11,
-    "Healthcare & life sciences": 8,
+    "Marketing & advertising": 13,
+    "Education & training": 10,
+    "Healthcare & life sciences": 9,
     "Legal": 7,
     "Media & publishing": 6,
+    "Manufacturing & logistics": 4,
     "Nonprofit & government": 3,
-    "Manufacturing & logistics": 3,
+    "AI training & data annotation": 3,
     "Finance & insurance": 2,
-    "AI training & data annotation": 2,
+    "Software & technology": 2,
     "Retail & e-commerce": 1,
-    "Travel & hospitality": 1,
-    "Software & technology": 1
+    "Travel & hospitality": 1
   },
   "sources": [
     {
@@ -573,7 +576,7 @@
         "us-remote \"production editor\": 0 results (Adzuna reports 0 total matches)",
         "us-remote \"catalog quality\": 0 results (Adzuna reports 0 total matches)"
       ],
-      "ms": 10038
+      "ms": 10598
     },
     {
       "id": "jooble",
@@ -581,7 +584,7 @@
       "status": "ok",
       "fetched": 200,
       "warnings": [],
-      "ms": 1946
+      "ms": 2510
     },
     {
       "id": "remotive",
@@ -589,17 +592,17 @@
       "status": "ok",
       "fetched": 672,
       "warnings": [],
-      "ms": 1794
+      "ms": 1186
     },
     {
       "id": "weworkremotely",
       "label": "We Work Remotely",
       "status": "ok",
-      "fetched": 665,
+      "fetched": 673,
       "warnings": [
         "remote-marketing-jobs.rss: HTTP 301 Moved Permanently"
       ],
-      "ms": 3826
+      "ms": 4738
     },
     {
       "id": "himalayas",
@@ -607,7 +610,7 @@
       "status": "ok",
       "fetched": 240,
       "warnings": [],
-      "ms": 489
+      "ms": 456
     },
     {
       "id": "jobicy",
@@ -615,7 +618,7 @@
       "status": "ok",
       "fetched": 481,
       "warnings": [],
-      "ms": 5393
+      "ms": 4597
     },
     {
       "id": "remoteok",
@@ -623,7 +626,7 @@
       "status": "ok",
       "fetched": 99,
       "warnings": [],
-      "ms": 649
+      "ms": 491
     },
     {
       "id": "workingnomads",
@@ -631,7 +634,7 @@
       "status": "ok",
       "fetched": 37,
       "warnings": [],
-      "ms": 363
+      "ms": 117
     },
     {
       "id": "arbeitnow",
@@ -639,7 +642,7 @@
       "status": "ok",
       "fetched": 300,
       "warnings": [],
-      "ms": 258
+      "ms": 426
     }
   ]
 }
