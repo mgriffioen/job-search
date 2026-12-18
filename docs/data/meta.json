@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T12:34:20.983Z",
-  "durationMs": 19619,
+  "generatedAt": "2026-12-18T20:29:12.870Z",
+  "durationMs": 21176,
   "candidate": {
     "name": "Emily Griffioen",
     "headline": "Content & editorial QA — 10 years reviewing customer-facing marketing content",
@@ -148,47 +148,52 @@
     "maxAgeDays": 60
   },
   "counts": {
-    "fetched": 2633,
-    "unique": 1683,
-    "published": 94,
+    "fetched": 2643,
+    "unique": 1693,
+    "published": 103,
     "dropped": {
-      "location": 557,
+      "location": 570,
       "stale": 0,
-      "noTermMatch": 1032
+      "noTermMatch": 1020
     }
   },
   "terms": {
-    "editor": 34,
-    "proofreader": 8,
+    "editor": 35,
+    "proofreader": 10,
     "content writer": 6,
     "copywriter": 5,
     "content specialist": 5,
-    "copy editor": 4,
-    "content reviewer": 4,
-    "editorial manager": 3,
+    "copy editor": 3,
+    "content editor": 3,
     "editorial specialist": 3,
+    "editorial manager": 3,
+    "content reviewer": 3,
     "content designer": 2,
     "content quality": 2,
+    "email marketing specialist": 2,
     "content auditor": 2,
     "content operations": 2,
+    "managing editor": 1,
     "marketing qa specialist": 1,
     "editorial quality specialist": 1,
     "freelance writer": 1,
     "editorial assistant": 1,
     "digital editor": 1,
     "documentation specialist": 1,
-    "content editor": 1,
-    "email marketing specialist": 1,
+    "quality assurance specialist": 1,
     "contract copy editor": 1,
     "editorial qa": 1,
     "editorial operations": 1,
+    "qa specialist": 1,
+    "curriculum specialist": 1,
+    "content operations manager": 1,
     "technical writer": 1,
     "editorial qa specialist": 1,
     "associate editor": 1
   },
   "matchedIn": {
-    "title": 91,
-    "tags": 0,
+    "title": 96,
+    "tags": 4,
     "description": 3
   },
   "unmatched": [
@@ -238,13 +243,13 @@
       "source": "Jooble"
     },
     {
-      "title": "Editorial Strategist",
-      "company": "omniscient",
+      "title": "(USA) Manager, Editorial- Fashion",
+      "company": "Walmart Inc.",
       "source": "Jooble"
     },
     {
-      "title": "Graphic and Editorial Design Expert | Micro1",
-      "company": "Confidential Client | Independent Referral Recruiter",
+      "title": "Editorial Strategist",
+      "company": "omniscient",
       "source": "Jooble"
     },
     {
@@ -253,8 +258,8 @@
       "source": "Jooble"
     },
     {
-      "title": "Brand & Editorial Marketer",
-      "company": "tldr.tech",
+      "title": "Graphic and Editorial Design Expert | Micro1",
+      "company": "Confidential Client | Independent Referral Recruiter",
       "source": "Jooble"
     },
     {
@@ -263,18 +268,23 @@
       "source": "Jooble"
     },
     {
+      "title": "Brand & Editorial Marketer",
+      "company": "tldr.tech",
+      "source": "Jooble"
+    },
+    {
       "title": "College Manuscript Editorial Internship, Spring 2027",
+      "company": "W.W. Norton & Company, Inc.",
+      "source": "Jooble"
+    },
+    {
+      "title": "Anthropology and Archaeology Editorial Internship, Spring 2027",
       "company": "W.W. Norton & Company, Inc.",
       "source": "Jooble"
     },
     {
       "title": "Content Lead (Editorial, AEO/GEO & Social)",
       "company": "catena",
-      "source": "Jooble"
-    },
-    {
-      "title": "Anthropology and Archaeology Editorial Internship, Spring 2027",
-      "company": "W.W. Norton & Company, Inc.",
       "source": "Jooble"
     },
     {
@@ -298,28 +308,8 @@
       "source": "Jooble"
     },
     {
-      "title": "Editorial Director, Brand & Creative Partnerships",
-      "company": "Stripe",
-      "source": "Jooble"
-    },
-    {
-      "title": "Digital Marketing Content Manager",
-      "company": "Virtual Vocations Inc",
-      "source": "Jooble"
-    },
-    {
-      "title": "Remote Copy Strategist",
-      "company": "Virtual Vocations Inc",
-      "source": "Jooble"
-    },
-    {
-      "title": "Remote Neuroscience QA Lead Quality Architect",
-      "company": "SuperAnnotate AI",
-      "source": "Jooble"
-    },
-    {
-      "title": "Editorial Director",
-      "company": "Virtual Vocations Inc",
+      "title": "Head of Quality",
+      "company": "S Knights Recruitment",
       "source": "Jooble"
     },
     {
@@ -335,11 +325,6 @@
     {
       "title": "Content Editors and Specialists - Multiple Roles",
       "company": "Centre for Effective Altruism",
-      "source": "Jooble"
-    },
-    {
-      "title": "Social Media & Content Creator",
-      "company": "Vay",
       "source": "Jooble"
     },
     {
@@ -403,11 +388,6 @@
       "source": "We Work Remotely"
     },
     {
-      "title": "General Counsel",
-      "company": "Formidable",
-      "source": "We Work Remotely"
-    },
-    {
       "title": "DeFi Trader",
       "company": "Acera",
       "source": "We Work Remotely"
@@ -445,6 +425,11 @@
     {
       "title": "Head of Communications",
       "company": "Tailscale",
+      "source": "We Work Remotely"
+    },
+    {
+      "title": "Podcast Distribution & Growth Manager",
+      "company": "podcasthub",
       "source": "We Work Remotely"
     },
     {
@@ -491,28 +476,48 @@
       "title": "FT/PT Remote AI Prompt Engineering & Evaluation - Will Train",
       "company": "DataAnnotation.tech",
       "source": "We Work Remotely"
+    },
+    {
+      "title": "AI Drama Creative Strategist - $3K-$10K/mo Base + % of Ad Spend + Uncapped Bonuses",
+      "company": "Lunavia",
+      "source": "We Work Remotely"
+    },
+    {
+      "title": "Intuit TurboTax, Customer Support Representative (US-REMOTE)",
+      "company": "Working Solutions",
+      "source": "We Work Remotely"
+    },
+    {
+      "title": "Senior Software Engineer",
+      "company": "Collaboration.Ai",
+      "source": "We Work Remotely"
+    },
+    {
+      "title": "Enterprise Account Executive",
+      "company": "C4Media Inc.",
+      "source": "We Work Remotely"
     }
   ],
-  "freshLast48h": 12,
-  "contract": 42,
+  "freshLast48h": 31,
+  "contract": 48,
   "modes": {
-    "writing": 16,
-    "reviewing": 78
+    "writing": 17,
+    "reviewing": 86
   },
-  "technical": 0,
+  "technical": 1,
   "industries": {
-    "Marketing & advertising": 12,
-    "Healthcare & life sciences": 7,
-    "Media & publishing": 7,
+    "Media & publishing": 13,
+    "Marketing & advertising": 11,
+    "Healthcare & life sciences": 9,
+    "AI training & data annotation": 7,
+    "Education & training": 6,
     "Legal": 5,
-    "AI training & data annotation": 5,
-    "Education & training": 4,
-    "Manufacturing & logistics": 3,
-    "Finance & insurance": 2,
-    "Nonprofit & government": 2,
+    "Manufacturing & logistics": 4,
+    "Finance & insurance": 3,
+    "Travel & hospitality": 2,
     "Real estate & construction": 2,
     "Crypto & gaming": 1,
-    "Travel & hospitality": 1,
+    "Nonprofit & government": 1,
     "Software & technology": 1
   },
   "sources": [
@@ -548,7 +553,7 @@
       "id": "adzuna",
       "label": "Adzuna",
       "status": "ok",
-      "fetched": 158,
+      "fetched": 160,
       "warnings": [
         "michigan-remote \"content audit\": 0 results (Adzuna reports 0 total matches)",
         "michigan-remote \"assessment editor\": 0 results (Adzuna reports 0 total matches)",
@@ -574,7 +579,7 @@
         "us-remote \"editorial quality\": 0 results (Adzuna reports 0 total matches)",
         "us-remote \"quality editor\": 0 results (Adzuna reports 0 total matches)"
       ],
-      "ms": 7935
+      "ms": 6251
     },
     {
       "id": "jooble",
@@ -582,7 +587,7 @@
       "status": "ok",
       "fetched": 200,
       "warnings": [],
-      "ms": 2480
+      "ms": 2133
     },
     {
       "id": "remotive",
@@ -590,17 +595,17 @@
       "status": "ok",
       "fetched": 624,
       "warnings": [],
-      "ms": 1169
+      "ms": 1179
     },
     {
       "id": "weworkremotely",
       "label": "We Work Remotely",
       "status": "ok",
-      "fetched": 729,
+      "fetched": 732,
       "warnings": [
         "remote-marketing-jobs.rss: HTTP 301 Moved Permanently"
       ],
-      "ms": 645
+      "ms": 2576
     },
     {
       "id": "himalayas",
@@ -608,15 +613,15 @@
       "status": "ok",
       "fetched": 240,
       "warnings": [],
-      "ms": 419
+      "ms": 392
     },
     {
       "id": "jobicy",
       "label": "Jobicy",
       "status": "ok",
-      "fetched": 253,
+      "fetched": 259,
       "warnings": [],
-      "ms": 5103
+      "ms": 5900
     },
     {
       "id": "remoteok",
@@ -624,15 +629,15 @@
       "status": "ok",
       "fetched": 100,
       "warnings": [],
-      "ms": 489
+      "ms": 805
     },
     {
       "id": "workingnomads",
       "label": "Working Nomads",
       "status": "ok",
-      "fetched": 43,
+      "fetched": 42,
       "warnings": [],
-      "ms": 367
+      "ms": 534
     },
     {
       "id": "arbeitnow",
@@ -640,7 +645,7 @@
       "status": "ok",
       "fetched": 300,
       "warnings": [],
-      "ms": 244
+      "ms": 264
     }
   ]
 }
