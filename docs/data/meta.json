@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T15:00:03.235Z",
-  "durationMs": 83021,
+  "generatedAt": "2026-12-21T22:59:15.763Z",
+  "durationMs": 25190,
   "candidate": {
     "name": "Emily Griffioen",
     "headline": "Content & editorial QA — 10 years reviewing customer-facing marketing content",
@@ -148,44 +148,42 @@
     "maxAgeDays": 60
   },
   "counts": {
-    "fetched": 2863,
-    "unique": 1744,
-    "published": 71,
+    "fetched": 2852,
+    "unique": 1767,
+    "published": 72,
     "dropped": {
-      "location": 632,
+      "location": 663,
       "stale": 0,
-      "noTermMatch": 1041
+      "noTermMatch": 1032
     }
   },
   "terms": {
-    "editor": 15,
-    "email marketing specialist": 12,
-    "content specialist": 9,
+    "email marketing specialist": 13,
+    "editor": 13,
+    "content specialist": 10,
+    "copywriter": 6,
     "content writer": 6,
-    "copywriter": 4,
-    "content operations": 4,
+    "content operations": 3,
+    "managing editor": 2,
     "technical writer": 2,
     "content designer": 2,
+    "quality specialist": 2,
     "content reviewer": 2,
     "content auditor": 2,
-    "managing editor": 1,
     "digital content specialist": 1,
-    "web content specialist": 1,
     "freelance writer": 1,
-    "marketing qa": 1,
-    "qa analyst": 1,
+    "web content specialist": 1,
+    "qa specialist": 1,
     "content coordinator": 1,
     "e-commerce content specialist": 1,
-    "quality specialist": 1,
-    "qa specialist": 1,
     "curriculum writer": 1,
     "content producer": 1,
     "editorial quality": 1
   },
   "matchedIn": {
-    "title": 65,
+    "title": 67,
     "tags": 2,
-    "description": 4
+    "description": 3
   },
   "unmatched": [
     {
@@ -269,6 +267,11 @@
       "source": "Adzuna"
     },
     {
+      "title": "Email Marketing Manager- REMOTE POSITION",
+      "company": "3 Little Birds Interactive",
+      "source": "Jooble"
+    },
+    {
       "title": "Email Marketing Coordinator",
       "company": "Align Strategic LLC",
       "source": "Jooble"
@@ -284,18 +287,23 @@
       "source": "Jooble"
     },
     {
-      "title": "Email & SMS Marketing Strategist",
-      "company": "Jobgether",
-      "source": "Jooble"
-    },
-    {
-      "title": "Remote Programmatic Coordinator: Campaigns & Optimization",
-      "company": "AXM (Ars X Machina)",
+      "title": "Influencer Marketing Campaign Coordinator - Remote",
+      "company": "Gondola",
       "source": "Jooble"
     },
     {
       "title": "Senior Lifecycle Marketing Manager",
       "company": "Rare Candy",
+      "source": "Jooble"
+    },
+    {
+      "title": "AI Creative Strategist",
+      "company": "Gamma",
+      "source": "Jooble"
+    },
+    {
+      "title": "Content Strategist",
+      "company": "Splitero",
       "source": "Jooble"
     },
     {
@@ -309,12 +317,7 @@
       "source": "Jooble"
     },
     {
-      "title": "Remote Quality Assurance (QA) Lead - Data Abstraction (Epic)",
-      "company": "CSI Companies",
-      "source": "Jooble"
-    },
-    {
-      "title": "Integrated Campaign Manager",
+      "title": "Integrated Campaign Manager - 8-month Contract",
       "company": "SentinelOne",
       "source": "Jooble"
     },
@@ -359,13 +362,18 @@
       "source": "Jooble"
     },
     {
-      "title": "Remote Specialty Sales Learning & Development Specialist",
-      "company": "Dreambound",
+      "title": "Transportation Learning Experience Designer (LXD) / Instructional Designer",
+      "company": "Goins Sweitzer Engineers and Consultants, PLLC",
       "source": "Jooble"
     },
     {
-      "title": "Transportation Learning Experience Designer (LXD) / Instructional Designer",
-      "company": "Goins Sweitzer Engineers and Consultants, PLLC",
+      "title": "Remote Obesity Sales Training & Learning Manager",
+      "company": "Amgen",
+      "source": "Jooble"
+    },
+    {
+      "title": "Learning Development Manager",
+      "company": "Virtual Vocations Inc",
       "source": "Jooble"
     },
     {
@@ -477,39 +485,28 @@
       "title": "Head of Communications",
       "company": "Tailscale",
       "source": "We Work Remotely"
-    },
-    {
-      "title": "Senior / Staff Threat Intelligence Analyst, Hacks",
-      "company": "TRM Labs",
-      "source": "We Work Remotely"
-    },
-    {
-      "title": "Podcast Distribution & Growth Manager",
-      "company": "podcasthub",
-      "source": "We Work Remotely"
     }
   ],
-  "freshLast48h": 14,
-  "contract": 41,
+  "freshLast48h": 16,
+  "contract": 43,
   "modes": {
-    "writing": 30,
-    "reviewing": 41
+    "writing": 33,
+    "reviewing": 39
   },
   "technical": 0,
   "industries": {
     "Marketing & advertising": 11,
-    "Education & training": 6,
     "Healthcare & life sciences": 5,
-    "Legal": 5,
+    "Finance & insurance": 4,
     "Media & publishing": 4,
-    "Nonprofit & government": 4,
-    "Travel & hospitality": 3,
+    "Legal": 4,
+    "Education & training": 4,
+    "Nonprofit & government": 3,
+    "Retail & e-commerce": 3,
     "Staffing & recruiting": 2,
-    "Finance & insurance": 2,
-    "Software & technology": 2,
-    "Retail & e-commerce": 2,
     "AI training & data annotation": 1,
-    "Real estate & construction": 1
+    "Real estate & construction": 1,
+    "Travel & hospitality": 1
   },
   "sources": [
     {
@@ -544,11 +541,11 @@
       "id": "adzuna",
       "label": "Adzuna",
       "status": "ok",
-      "fetched": 163,
+      "fetched": 164,
       "warnings": [
-        "michigan-remote \"copyediting\": HTTP 503 Service Temporarily Unavailable",
-        "michigan-remote \"content reviewer\": HTTP 503 Service Temporarily Unavailable",
-        "michigan-remote \"content auditor\": HTTP 503 Service Temporarily Unavailable",
+        "michigan-remote \"copyediting\": 0 results (Adzuna reports 0 total matches)",
+        "michigan-remote \"content reviewer\": 0 results (Adzuna reports 0 total matches)",
+        "michigan-remote \"content auditor\": 0 results (Adzuna reports 0 total matches)",
         "michigan-remote \"quality editor\": 0 results (Adzuna reports 0 total matches)",
         "michigan-remote \"editorial specialist\": 0 results (Adzuna reports 0 total matches)",
         "michigan-remote \"production editor\": 0 results (Adzuna reports 0 total matches)",
@@ -560,8 +557,7 @@
         "michigan-remote \"catalog quality\": 0 results (Adzuna reports 0 total matches)",
         "michigan-remote \"product information\": 0 results (Adzuna reports 0 total matches)",
         "michigan-remote \"content specialist\": 0 results (Adzuna reports 0 total matches)",
-        "michigan-remote \"email marketing\": HTTP 503 Service Temporarily Unavailable",
-        "michigan-remote \"campaign quality\": HTTP 503 Service Temporarily Unavailable",
+        "michigan-remote \"campaign quality\": 0 results (Adzuna reports 0 total matches)",
         "michigan-remote \"marketing qa\": 0 results (Adzuna reports 0 total matches)",
         "michigan-remote \"content integrity\": 0 results (Adzuna reports 0 total matches)",
         "us-remote \"production editor\": 0 results (Adzuna reports 0 total matches)",
@@ -571,7 +567,7 @@
         "us-remote \"campaign quality\": 0 results (Adzuna reports 0 total matches)",
         "us-remote \"marketing qa\": 0 results (Adzuna reports 0 total matches)"
       ],
-      "ms": 68681
+      "ms": 10741
     },
     {
       "id": "jooble",
@@ -579,7 +575,7 @@
       "status": "ok",
       "fetched": 200,
       "warnings": [],
-      "ms": 2351
+      "ms": 2652
     },
     {
       "id": "remotive",
@@ -587,17 +583,17 @@
       "status": "ok",
       "fetched": 624,
       "warnings": [],
-      "ms": 2186
+      "ms": 2564
     },
     {
       "id": "weworkremotely",
       "label": "We Work Remotely",
       "status": "ok",
-      "fetched": 682,
+      "fetched": 669,
       "warnings": [
         "remote-marketing-jobs.rss: HTTP 301 Moved Permanently"
       ],
-      "ms": 609
+      "ms": 709
     },
     {
       "id": "himalayas",
@@ -605,7 +601,7 @@
       "status": "ok",
       "fetched": 240,
       "warnings": [],
-      "ms": 461
+      "ms": 986
     },
     {
       "id": "jobicy",
@@ -613,7 +609,7 @@
       "status": "ok",
       "fetched": 520,
       "warnings": [],
-      "ms": 6577
+      "ms": 5719
     },
     {
       "id": "remoteok",
@@ -621,15 +617,15 @@
       "status": "ok",
       "fetched": 99,
       "warnings": [],
-      "ms": 550
+      "ms": 515
     },
     {
       "id": "workingnomads",
       "label": "Working Nomads",
       "status": "ok",
-      "fetched": 38,
+      "fetched": 39,
       "warnings": [],
-      "ms": 575
+      "ms": 281
     },
     {
       "id": "arbeitnow",
@@ -637,7 +633,7 @@
       "status": "ok",
       "fetched": 300,
       "warnings": [],
-      "ms": 211
+      "ms": 387
     }
   ]
 }
