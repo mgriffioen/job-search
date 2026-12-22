@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T13:53:25.691Z",
-  "durationMs": 22657,
+  "generatedAt": "2026-12-22T21:25:39.046Z",
+  "durationMs": 23330,
   "candidate": {
     "name": "Emily Griffioen",
     "headline": "Content & editorial QA — 10 years reviewing customer-facing marketing content",
@@ -148,44 +148,42 @@
     "maxAgeDays": 60
   },
   "counts": {
-    "fetched": 2887,
-    "unique": 1720,
-    "published": 78,
+    "fetched": 2888,
+    "unique": 1724,
+    "published": 82,
     "dropped": {
-      "location": 554,
+      "location": 545,
       "stale": 2,
-      "noTermMatch": 1086
+      "noTermMatch": 1095
     }
   },
   "terms": {
     "content reviewer": 12,
     "email marketing specialist": 11,
+    "content writer": 10,
     "editor": 10,
     "content specialist": 9,
-    "content writer": 6,
-    "copywriter": 5,
+    "copywriter": 6,
     "technical writer": 3,
     "digital content specialist": 3,
+    "managing editor": 2,
     "content designer": 2,
     "content operations": 2,
     "associate editor": 1,
-    "managing editor": 1,
+    "freelance writer": 1,
     "quality assurance coordinator": 1,
     "web content specialist": 1,
-    "editorial quality specialist": 1,
-    "freelance writer": 1,
     "content marketing specialist": 1,
-    "marketing copywriter": 1,
     "content coordinator": 1,
-    "quality assurance specialist": 1,
-    "qa specialist": 1,
+    "editorial specialist": 1,
     "documentation specialist": 1,
-    "qa analyst": 1,
+    "quality assurance specialist": 1,
+    "quality analyst": 1,
     "content producer": 1,
     "editorial quality": 1
   },
   "matchedIn": {
-    "title": 72,
+    "title": 76,
     "tags": 4,
     "description": 2
   },
@@ -346,13 +344,33 @@
       "source": "Jooble"
     },
     {
+      "title": "Remote Copy Strategist",
+      "company": "Virtual Vocations Inc",
+      "source": "Jooble"
+    },
+    {
       "title": "Essay Specialist (FT) - Remote",
       "company": "Vanguard College Prep",
       "source": "Jooble"
     },
     {
-      "title": "Remote Copy Strategist",
-      "company": "Virtual Vocations Inc",
+      "title": "Editorial Associate (Temporary, Anticipated Oct 2026 - Jun 2027, Remote)",
+      "company": "TCI",
+      "source": "Jooble"
+    },
+    {
+      "title": "Audio Transcription Specialist",
+      "company": "Alignerr",
+      "source": "Jooble"
+    },
+    {
+      "title": "Content Lead (Editorial, AEO/GEO & Social)",
+      "company": "Catena",
+      "source": "Jooble"
+    },
+    {
+      "title": "Web Specialist",
+      "company": "Medical Decicion Logic Inc",
       "source": "Jooble"
     },
     {
@@ -371,6 +389,11 @@
       "source": "Jooble"
     },
     {
+      "title": "Site Merchandising Specialist",
+      "company": "Utopia",
+      "source": "Jooble"
+    },
+    {
       "title": "Remote Travel Marketing Strategist",
       "company": "Prestigetravelpartner",
       "source": "Jooble"
@@ -381,13 +404,13 @@
       "source": "Jooble"
     },
     {
-      "title": "Site Merchandising Specialist",
-      "company": "Utopia",
+      "title": "Remote Travel Concierge & Content Creator",
+      "company": "Prestigetravelpartner",
       "source": "Jooble"
     },
     {
-      "title": "Marketing Technologist (Remote)",
-      "company": "Kohl's",
+      "title": "EXECUTIVE ASSISTANT",
+      "company": "Somewhere",
       "source": "Jooble"
     },
     {
@@ -464,49 +487,24 @@
       "title": "Head of Marketing & Communications",
       "company": "garden3d",
       "source": "We Work Remotely"
-    },
-    {
-      "title": "Remote Market Mentor (Training)",
-      "company": "Acera",
-      "source": "We Work Remotely"
-    },
-    {
-      "title": "Healthcare Sales Specialist",
-      "company": "Oasis Marketing Solutions",
-      "source": "We Work Remotely"
-    },
-    {
-      "title": "DeFi Trader",
-      "company": "Acera",
-      "source": "We Work Remotely"
-    },
-    {
-      "title": "Copy Writer",
-      "company": "Contra",
-      "source": "We Work Remotely"
-    },
-    {
-      "title": "Customer Success Manager",
-      "company": "Expensify",
-      "source": "We Work Remotely"
     }
   ],
-  "freshLast48h": 13,
-  "contract": 33,
+  "freshLast48h": 19,
+  "contract": 34,
   "modes": {
-    "writing": 34,
+    "writing": 38,
     "reviewing": 44
   },
   "technical": 1,
   "industries": {
-    "Healthcare & life sciences": 11,
-    "Marketing & advertising": 10,
-    "Media & publishing": 5,
-    "Legal": 4,
+    "Healthcare & life sciences": 10,
+    "Marketing & advertising": 9,
+    "Media & publishing": 6,
+    "Legal": 5,
     "Nonprofit & government": 3,
+    "Education & training": 3,
     "Finance & insurance": 2,
     "Travel & hospitality": 2,
-    "Education & training": 2,
     "Retail & e-commerce": 1
   },
   "sources": [
@@ -542,7 +540,7 @@
       "id": "adzuna",
       "label": "Adzuna",
       "status": "ok",
-      "fetched": 164,
+      "fetched": 159,
       "warnings": [
         "michigan-remote \"production editor\": 0 results (Adzuna reports 0 total matches)",
         "michigan-remote \"digital editor\": 0 results (Adzuna reports 0 total matches)",
@@ -563,6 +561,7 @@
         "michigan-remote \"freelance editor\": 0 results (Adzuna reports 0 total matches)",
         "us-remote \"production editor\": 0 results (Adzuna reports 0 total matches)",
         "us-remote \"editorial operations\": 0 results (Adzuna reports 0 total matches)",
+        "us-remote \"product content\": 0 results (Adzuna reports 0 total matches)",
         "us-remote \"catalog quality\": 0 results (Adzuna reports 0 total matches)",
         "us-remote \"campaign quality\": 0 results (Adzuna reports 0 total matches)",
         "us-remote \"marketing qa\": 0 results (Adzuna reports 0 total matches)",
@@ -570,7 +569,7 @@
         "us-remote \"assessment editor\": 0 results (Adzuna reports 0 total matches)",
         "us-remote \"curriculum editor\": 0 results (Adzuna reports 0 total matches)"
       ],
-      "ms": 9339
+      "ms": 10103
     },
     {
       "id": "jooble",
@@ -578,7 +577,7 @@
       "status": "ok",
       "fetched": 200,
       "warnings": [],
-      "ms": 1963
+      "ms": 2311
     },
     {
       "id": "remotive",
@@ -586,17 +585,17 @@
       "status": "ok",
       "fetched": 624,
       "warnings": [],
-      "ms": 1497
+      "ms": 1748
     },
     {
       "id": "weworkremotely",
       "label": "We Work Remotely",
       "status": "ok",
-      "fetched": 649,
+      "fetched": 646,
       "warnings": [
         "remote-marketing-jobs.rss: HTTP 301 Moved Permanently"
       ],
-      "ms": 710
+      "ms": 648
     },
     {
       "id": "himalayas",
@@ -604,23 +603,23 @@
       "status": "ok",
       "fetched": 240,
       "warnings": [],
-      "ms": 537
+      "ms": 749
     },
     {
       "id": "jobicy",
       "label": "Jobicy",
       "status": "ok",
-      "fetched": 572,
+      "fetched": 580,
       "warnings": [],
-      "ms": 6037
+      "ms": 5675
     },
     {
       "id": "remoteok",
       "label": "RemoteOK",
       "status": "ok",
-      "fetched": 99,
+      "fetched": 100,
       "warnings": [],
-      "ms": 979
+      "ms": 758
     },
     {
       "id": "workingnomads",
@@ -628,7 +627,7 @@
       "status": "ok",
       "fetched": 39,
       "warnings": [],
-      "ms": 460
+      "ms": 356
     },
     {
       "id": "arbeitnow",
@@ -636,7 +635,7 @@
       "status": "ok",
       "fetched": 300,
       "warnings": [],
-      "ms": 262
+      "ms": 264
     }
   ]
 }
