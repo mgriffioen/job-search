@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T13:38:16.608Z",
-  "durationMs": 21270,
+  "generatedAt": "2026-12-23T21:17:35.256Z",
+  "durationMs": 20378,
   "candidate": {
     "name": "Emily Griffioen",
     "headline": "Content & editorial QA — 10 years reviewing customer-facing marketing content",
@@ -148,35 +148,39 @@
     "maxAgeDays": 60
   },
   "counts": {
-    "fetched": 2760,
-    "unique": 1721,
-    "published": 107,
+    "fetched": 2739,
+    "unique": 1717,
+    "published": 109,
     "dropped": {
-      "location": 559,
+      "location": 584,
       "stale": 1,
-      "noTermMatch": 1054
+      "noTermMatch": 1023
     }
   },
   "terms": {
     "editor": 40,
-    "email marketing specialist": 11,
-    "copywriter": 10,
-    "content specialist": 9,
+    "email marketing specialist": 9,
+    "copywriter": 8,
+    "content specialist": 8,
     "proofreader": 7,
-    "content writer": 5,
+    "content writer": 6,
+    "content operations": 4,
     "copy editor": 3,
     "editorial manager": 3,
-    "content operations": 3,
+    "freelance writer": 2,
     "content designer": 2,
     "managing editor": 1,
-    "curriculum developer": 1,
-    "editorial assistant": 1,
     "web content specialist": 1,
-    "freelance writer": 1,
+    "editorial assistant": 1,
     "digital content specialist": 1,
     "quality assurance coordinator": 1,
     "content developer": 1,
+    "content quality": 1,
+    "quality specialist": 1,
+    "qa specialist": 1,
+    "content marketing specialist": 1,
     "editorial qa": 1,
+    "content producer": 1,
     "curriculum writer": 1,
     "editorial operations": 1,
     "technical writer": 1,
@@ -184,8 +188,8 @@
     "editorial quality": 1
   },
   "matchedIn": {
-    "title": 105,
-    "tags": 0,
+    "title": 103,
+    "tags": 4,
     "description": 2
   },
   "unmatched": [
@@ -295,11 +299,6 @@
       "source": "Jooble"
     },
     {
-      "title": "Learning Experience Manager",
-      "company": "Virtual Vocations Inc",
-      "source": "Jooble"
-    },
-    {
       "title": "Narrative and Editorial Lead",
       "company": "Brighthire",
       "source": "Jooble"
@@ -345,12 +344,12 @@
       "source": "Jooble"
     },
     {
-      "title": "College Manuscript Editorial Internship, Spring 2027",
+      "title": "Planetary Sciences Editorial Internship, Spring 2027",
       "company": "W.W. Norton & Company, Inc.",
       "source": "Jooble"
     },
     {
-      "title": "Planetary Sciences Editorial Internship, Spring 2027",
+      "title": "College Manuscript Editorial Internship, Spring 2027",
       "company": "W.W. Norton & Company, Inc.",
       "source": "Jooble"
     },
@@ -365,8 +364,8 @@
       "source": "Jooble"
     },
     {
-      "title": "Editorial, Deck & Document Designer (AI Evaluation)",
-      "company": "Confidential Client | Independent Referral Recruiter",
+      "title": "Editorial Director, Brand & Creative Partnerships",
+      "company": "Stripe",
       "source": "Jooble"
     },
     {
@@ -460,11 +459,6 @@
       "source": "We Work Remotely"
     },
     {
-      "title": "Head of Technology",
-      "company": "Sanctuary Computer",
-      "source": "We Work Remotely"
-    },
-    {
       "title": "Online English Teacher",
       "company": "Native Camp",
       "source": "We Work Remotely"
@@ -488,29 +482,41 @@
       "title": "Podcast Distribution & Growth Manager",
       "company": "podcasthub",
       "source": "We Work Remotely"
+    },
+    {
+      "title": "Enterprise Sales Development Representative",
+      "company": "Toptal",
+      "source": "We Work Remotely"
+    },
+    {
+      "title": "Entry-Level Account Manager",
+      "company": "NoGigiddy",
+      "source": "We Work Remotely"
     }
   ],
-  "freshLast48h": 12,
-  "contract": 60,
+  "freshLast48h": 20,
+  "contract": 57,
   "modes": {
-    "writing": 34,
-    "reviewing": 73
+    "writing": 33,
+    "reviewing": 76
   },
-  "technical": 0,
+  "technical": 1,
   "industries": {
     "Marketing & advertising": 14,
-    "AI training & data annotation": 9,
-    "Media & publishing": 8,
     "Legal": 8,
-    "Education & training": 7,
-    "Nonprofit & government": 6,
+    "Media & publishing": 7,
     "Healthcare & life sciences": 6,
+    "AI training & data annotation": 6,
+    "Education & training": 6,
+    "Finance & insurance": 5,
+    "Nonprofit & government": 5,
     "Retail & e-commerce": 3,
     "Manufacturing & logistics": 3,
     "Staffing & recruiting": 2,
-    "Finance & insurance": 2,
     "Travel & hospitality": 2,
-    "Real estate & construction": 2
+    "Real estate & construction": 2,
+    "Software & technology": 1,
+    "Crypto & gaming": 1
   },
   "sources": [
     {
@@ -545,7 +551,7 @@
       "id": "adzuna",
       "label": "Adzuna",
       "status": "ok",
-      "fetched": 197,
+      "fetched": 190,
       "warnings": [
         "michigan-remote \"editorial operations\": 0 results (Adzuna reports 0 total matches)",
         "michigan-remote \"product content\": 0 results (Adzuna reports 0 total matches)",
@@ -573,7 +579,7 @@
         "us-remote \"curriculum editor\": 0 results (Adzuna reports 0 total matches)",
         "us-remote \"freelance proofreader\": 0 results (Adzuna reports 0 total matches)"
       ],
-      "ms": 7236
+      "ms": 7619
     },
     {
       "id": "jooble",
@@ -581,7 +587,7 @@
       "status": "ok",
       "fetched": 200,
       "warnings": [],
-      "ms": 1973
+      "ms": 2008
     },
     {
       "id": "remotive",
@@ -589,17 +595,17 @@
       "status": "ok",
       "fetched": 576,
       "warnings": [],
-      "ms": 1349
+      "ms": 1146
     },
     {
       "id": "weworkremotely",
       "label": "We Work Remotely",
       "status": "ok",
-      "fetched": 640,
+      "fetched": 622,
       "warnings": [
         "remote-marketing-jobs.rss: HTTP 301 Moved Permanently"
       ],
-      "ms": 933
+      "ms": 437
     },
     {
       "id": "himalayas",
@@ -607,15 +613,15 @@
       "status": "ok",
       "fetched": 240,
       "warnings": [],
-      "ms": 443
+      "ms": 432
     },
     {
       "id": "jobicy",
       "label": "Jobicy",
       "status": "ok",
-      "fetched": 470,
+      "fetched": 474,
       "warnings": [],
-      "ms": 7110
+      "ms": 6533
     },
     {
       "id": "remoteok",
@@ -623,7 +629,7 @@
       "status": "ok",
       "fetched": 100,
       "warnings": [],
-      "ms": 535
+      "ms": 540
     },
     {
       "id": "workingnomads",
@@ -631,7 +637,7 @@
       "status": "ok",
       "fetched": 37,
       "warnings": [],
-      "ms": 608
+      "ms": 640
     },
     {
       "id": "arbeitnow",
@@ -639,7 +645,7 @@
       "status": "ok",
       "fetched": 300,
       "warnings": [],
-      "ms": 239
+      "ms": 231
     }
   ]
 }
