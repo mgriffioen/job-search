@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T13:43:38.357Z",
-  "durationMs": 20960,
+  "generatedAt": "2026-12-24T21:16:08.840Z",
+  "durationMs": 20560,
   "candidate": {
     "name": "Emily Griffioen",
     "headline": "Content & editorial QA — 10 years reviewing customer-facing marketing content",
@@ -148,45 +148,40 @@
     "maxAgeDays": 60
   },
   "counts": {
-    "fetched": 2683,
-    "unique": 1705,
-    "published": 89,
+    "fetched": 2673,
+    "unique": 1681,
+    "published": 81,
     "dropped": {
-      "location": 592,
+      "location": 585,
       "stale": 1,
-      "noTermMatch": 1023
+      "noTermMatch": 1014
     }
   },
   "terms": {
     "editor": 27,
     "content writer": 9,
     "email marketing specialist": 9,
-    "content specialist": 7,
-    "copywriter": 6,
+    "content specialist": 9,
+    "copywriter": 5,
     "content operations": 5,
-    "associate editor": 2,
     "proofreader": 2,
     "content designer": 2,
     "copy editor": 2,
-    "content producer": 2,
-    "technical writer": 2,
-    "qa reviewer": 2,
-    "managing editor": 1,
+    "associate editor": 1,
+    "production editor": 1,
+    "quality analyst": 1,
     "freelance writer": 1,
     "quality assurance coordinator": 1,
-    "content marketing specialist": 1,
-    "quality analyst": 1,
-    "production editor": 1,
-    "content editor": 1,
-    "quality assurance specialist": 1,
-    "curriculum specialist": 1,
+    "content producer": 1,
+    "technical writer": 1,
+    "editorial operations": 1,
     "editorial manager": 1,
-    "content auditor": 1,
+    "qa reviewer": 1,
     "editorial quality": 1
   },
   "matchedIn": {
-    "title": 80,
-    "tags": 4,
+    "title": 76,
+    "tags": 0,
     "description": 5
   },
   "unmatched": [
@@ -281,13 +276,8 @@
       "source": "Jooble"
     },
     {
-      "title": "Remote Travel Marketing Strategist",
-      "company": "Prestigetravelpartner",
-      "source": "Jooble"
-    },
-    {
-      "title": "Remote Travel Concierge & Content Creator",
-      "company": "Prestigetravelpartner",
+      "title": "Content Engineer",
+      "company": "Virtual Vocations Inc",
       "source": "Jooble"
     },
     {
@@ -306,18 +296,28 @@
       "source": "Jooble"
     },
     {
-      "title": "Vehicle Operations Logistics Specialist II (Manheim)",
-      "company": "Cox Enterprises",
+      "title": "Revenue Operations Specialist",
+      "company": "Virtual Vocations Inc",
       "source": "Jooble"
     },
     {
-      "title": "Revenue Operations Specialist",
+      "title": "Onboarding Operations Coordinator",
       "company": "Virtual Vocations Inc",
       "source": "Jooble"
     },
     {
       "title": "Director, Head of Editorial & Content",
       "company": "Agility Robotics",
+      "source": "Jooble"
+    },
+    {
+      "title": "Strategic Operations Specialist",
+      "company": "Virtual Vocations Inc",
+      "source": "Jooble"
+    },
+    {
+      "title": "Strategy and Operations Associate",
+      "company": "Virtual Vocations Inc",
       "source": "Jooble"
     },
     {
@@ -328,11 +328,6 @@
     {
       "title": "Director, Product Marketing - Portfolio",
       "company": "Outreach",
-      "source": "Jooble"
-    },
-    {
-      "title": "Lead Product Developer",
-      "company": "McGraw Hill LLC.",
       "source": "Jooble"
     },
     {
@@ -376,6 +371,11 @@
       "source": "Jooble"
     },
     {
+      "title": "Information Security Analyst",
+      "company": "Kohl's",
+      "source": "Jooble"
+    },
+    {
       "title": "Computer and Information Systems Manager",
       "company": "Tubi",
       "source": "Jooble"
@@ -391,6 +391,11 @@
       "source": "Jooble"
     },
     {
+      "title": "Director, Information Security GRC",
+      "company": "acquisition",
+      "source": "Jooble"
+    },
+    {
       "title": "Senior Director, Information Technology",
       "company": "Fortive",
       "source": "Jooble"
@@ -401,18 +406,8 @@
       "source": "Jooble"
     },
     {
-      "title": "Director, Information Security GRC",
-      "company": "acquisition",
-      "source": "Jooble"
-    },
-    {
       "title": "Health Information Release Specialist",
       "company": "Talkspace",
-      "source": "Jooble"
-    },
-    {
-      "title": "Senior Information Security Engineer",
-      "company": "Kastech Software Solutions Group",
       "source": "Jooble"
     },
     {
@@ -421,28 +416,8 @@
       "source": "Jooble"
     },
     {
-      "title": "Information Security Lead | remote (EU)",
-      "company": "Mapon",
-      "source": "Jooble"
-    },
-    {
-      "title": "Staff Information Security Analyst",
-      "company": "Addepar",
-      "source": "Jooble"
-    },
-    {
-      "title": "Director of Information Technology & Security",
-      "company": "Exodigo/89.005",
-      "source": "Jooble"
-    },
-    {
-      "title": "Information Systems Security Engineer",
-      "company": "Bellese",
-      "source": "Jooble"
-    },
-    {
-      "title": "Information Technology Lead, Microsoft 365",
-      "company": "Jabil",
+      "title": "Senior Information Security Engineer",
+      "company": "Kastech Software Solutions Group",
       "source": "Jooble"
     },
     {
@@ -489,29 +464,47 @@
       "title": "Full-Stack Developer",
       "company": "Fluence International, Inc.",
       "source": "Remotive"
+    },
+    {
+      "title": "WordPress Theme & Plugin Developer",
+      "company": "Steward Web Development",
+      "source": "Remotive"
+    },
+    {
+      "title": "Senior PHP Developer, AI-assisted (part-time contract)",
+      "company": "NetworkTigers, Inc.",
+      "source": "We Work Remotely"
+    },
+    {
+      "title": "Motion Designer",
+      "company": "garden3d",
+      "source": "We Work Remotely"
+    },
+    {
+      "title": "Python Coding AI Trainer",
+      "company": "Code4AI",
+      "source": "We Work Remotely"
     }
   ],
-  "freshLast48h": 20,
-  "contract": 36,
+  "freshLast48h": 18,
+  "contract": 34,
   "modes": {
-    "writing": 32,
-    "reviewing": 57
+    "writing": 28,
+    "reviewing": 53
   },
   "technical": 0,
   "industries": {
-    "Marketing & advertising": 14,
-    "Media & publishing": 9,
-    "Retail & e-commerce": 5,
+    "Marketing & advertising": 15,
     "Legal": 5,
-    "Education & training": 5,
     "Healthcare & life sciences": 4,
-    "Nonprofit & government": 4,
-    "AI training & data annotation": 4,
-    "Finance & insurance": 2,
-    "Travel & hospitality": 2,
+    "Media & publishing": 4,
+    "Retail & e-commerce": 3,
+    "Education & training": 3,
+    "AI training & data annotation": 3,
+    "Travel & hospitality": 1,
     "Staffing & recruiting": 1,
-    "Manufacturing & logistics": 1,
-    "Software & technology": 1
+    "Nonprofit & government": 1,
+    "Manufacturing & logistics": 1
   },
   "sources": [
     {
@@ -540,13 +533,13 @@
         "reserve": 12,
         "reason": "188 spendable across ~1 runs left — full budget available"
       },
-      "ms": 1
+      "ms": 0
     },
     {
       "id": "adzuna",
       "label": "Adzuna",
       "status": "ok",
-      "fetched": 198,
+      "fetched": 195,
       "warnings": [
         "michigan-remote \"campaign quality\": 0 results (Adzuna reports 0 total matches)",
         "michigan-remote \"marketing qa\": 0 results (Adzuna reports 0 total matches)",
@@ -571,7 +564,7 @@
         "us-remote \"freelance proofreader\": 0 results (Adzuna reports 0 total matches)",
         "us-remote \"editorial quality\": 0 results (Adzuna reports 0 total matches)"
       ],
-      "ms": 9449
+      "ms": 8485
     },
     {
       "id": "jooble",
@@ -579,7 +572,7 @@
       "status": "ok",
       "fetched": 200,
       "warnings": [],
-      "ms": 2358
+      "ms": 1888
     },
     {
       "id": "remotive",
@@ -587,17 +580,17 @@
       "status": "ok",
       "fetched": 576,
       "warnings": [],
-      "ms": 1121
+      "ms": 1055
     },
     {
       "id": "weworkremotely",
       "label": "We Work Remotely",
       "status": "ok",
-      "fetched": 613,
+      "fetched": 600,
       "warnings": [
         "remote-marketing-jobs.rss: HTTP 301 Moved Permanently"
       ],
-      "ms": 498
+      "ms": 573
     },
     {
       "id": "himalayas",
@@ -605,15 +598,15 @@
       "status": "ok",
       "fetched": 240,
       "warnings": [],
-      "ms": 390
+      "ms": 381
     },
     {
       "id": "jobicy",
       "label": "Jobicy",
       "status": "ok",
-      "fetched": 429,
+      "fetched": 435,
       "warnings": [],
-      "ms": 5211
+      "ms": 6034
     },
     {
       "id": "remoteok",
@@ -621,7 +614,7 @@
       "status": "ok",
       "fetched": 100,
       "warnings": [],
-      "ms": 704
+      "ms": 539
     },
     {
       "id": "workingnomads",
@@ -629,7 +622,7 @@
       "status": "ok",
       "fetched": 37,
       "warnings": [],
-      "ms": 326
+      "ms": 584
     },
     {
       "id": "arbeitnow",
@@ -637,7 +630,7 @@
       "status": "ok",
       "fetched": 300,
       "warnings": [],
-      "ms": 251
+      "ms": 208
     }
   ]
 }
