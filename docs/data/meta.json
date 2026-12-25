@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T13:37:00.274Z",
-  "durationMs": 20356,
+  "generatedAt": "2026-12-25T21:17:05.299Z",
+  "durationMs": 21492,
   "candidate": {
     "name": "Emily Griffioen",
     "headline": "Content & editorial QA — 10 years reviewing customer-facing marketing content",
@@ -148,34 +148,33 @@
     "maxAgeDays": 60
   },
   "counts": {
-    "fetched": 2458,
-    "unique": 1577,
-    "published": 92,
+    "fetched": 2441,
+    "unique": 1569,
+    "published": 94,
     "dropped": {
-      "location": 519,
+      "location": 547,
       "stale": 0,
-      "noTermMatch": 966
+      "noTermMatch": 928
     }
   },
   "terms": {
-    "editor": 38,
-    "content writer": 8,
+    "editor": 40,
+    "content writer": 7,
     "copywriter": 6,
     "copy editor": 5,
     "content operations": 5,
     "proofreader": 4,
     "content specialist": 4,
+    "editorial manager": 3,
+    "quality analyst": 2,
     "content editor": 2,
-    "editorial manager": 2,
     "content reviewer": 2,
-    "quality analyst": 1,
     "freelance writer": 1,
     "quality assurance coordinator": 1,
     "web content editor": 1,
     "content quality": 1,
     "editorial assistant": 1,
     "content designer": 1,
-    "qa specialist": 1,
     "editorial qa": 1,
     "content producer": 1,
     "technical writer": 1,
@@ -186,7 +185,7 @@
     "editorial quality": 1
   },
   "matchedIn": {
-    "title": 85,
+    "title": 87,
     "tags": 1,
     "description": 6
   },
@@ -237,11 +236,6 @@
       "source": "Adzuna"
     },
     {
-      "title": "Freelance Merchandising Copywriters & Copy Editors (Polish, Swedish, Dutch, and Turkish)",
-      "company": "Wordbank",
-      "source": "Jooble"
-    },
-    {
       "title": "Head of Content & Editorial",
       "company": "Pebl",
       "source": "Jooble"
@@ -287,12 +281,12 @@
       "source": "Jooble"
     },
     {
-      "title": "Anthropology and Archaeology Editorial Internship, Spring 2027",
+      "title": "College Manuscript Editorial Internship, Spring 2027",
       "company": "W.W. Norton & Company, Inc.",
       "source": "Jooble"
     },
     {
-      "title": "College Manuscript Editorial Internship, Spring 2027",
+      "title": "Anthropology and Archaeology Editorial Internship, Spring 2027",
       "company": "W.W. Norton & Company, Inc.",
       "source": "Jooble"
     },
@@ -312,12 +306,12 @@
       "source": "Jooble"
     },
     {
-      "title": "Remote Copy Strategist",
+      "title": "Digital Marketing Content Manager",
       "company": "Virtual Vocations Inc",
       "source": "Jooble"
     },
     {
-      "title": "Digital Marketing Content Manager",
+      "title": "Remote Copy Strategist",
       "company": "Virtual Vocations Inc",
       "source": "Jooble"
     },
@@ -457,11 +451,6 @@
       "source": "We Work Remotely"
     },
     {
-      "title": "Podcast Distribution & Growth Manager",
-      "company": "podcasthub",
-      "source": "We Work Remotely"
-    },
-    {
       "title": "Enterprise Sales Development Representative",
       "company": "Toptal",
       "source": "We Work Remotely"
@@ -490,24 +479,34 @@
       "title": "Senior Independent AI Engineer / Architect",
       "company": "A.Team",
       "source": "We Work Remotely"
+    },
+    {
+      "title": "Senior Independent Software Developer ($90-$170/hr)",
+      "company": "A.Team",
+      "source": "We Work Remotely"
+    },
+    {
+      "title": "Senior Shopify Developer (Remote + Flexible)",
+      "company": "Storetasker",
+      "source": "We Work Remotely"
     }
   ],
-  "freshLast48h": 17,
+  "freshLast48h": 25,
   "contract": 49,
   "modes": {
-    "writing": 18,
-    "reviewing": 74
+    "writing": 17,
+    "reviewing": 77
   },
   "technical": 0,
   "industries": {
     "Marketing & advertising": 12,
-    "Media & publishing": 9,
+    "Media & publishing": 8,
     "AI training & data annotation": 8,
-    "Education & training": 7,
+    "Education & training": 8,
     "Healthcare & life sciences": 5,
-    "Legal": 5,
-    "Nonprofit & government": 3,
-    "Retail & e-commerce": 3,
+    "Legal": 4,
+    "Retail & e-commerce": 4,
+    "Nonprofit & government": 2,
     "Travel & hospitality": 2,
     "Staffing & recruiting": 2,
     "Manufacturing & logistics": 1
@@ -545,7 +544,7 @@
       "id": "adzuna",
       "label": "Adzuna",
       "status": "ok",
-      "fetched": 139,
+      "fetched": 138,
       "warnings": [
         "michigan-remote \"content audit\": 0 results (Adzuna reports 0 total matches)",
         "michigan-remote \"assessment editor\": 0 results (Adzuna reports 0 total matches)",
@@ -573,7 +572,7 @@
         "us-remote \"editorial quality\": 0 results (Adzuna reports 0 total matches)",
         "us-remote \"content auditor\": 0 results (Adzuna reports 0 total matches)"
       ],
-      "ms": 8012
+      "ms": 10310
     },
     {
       "id": "jooble",
@@ -581,7 +580,7 @@
       "status": "ok",
       "fetched": 200,
       "warnings": [],
-      "ms": 2103
+      "ms": 2274
     },
     {
       "id": "remotive",
@@ -589,17 +588,17 @@
       "status": "ok",
       "fetched": 576,
       "warnings": [],
-      "ms": 1497
+      "ms": 1264
     },
     {
       "id": "weworkremotely",
       "label": "We Work Remotely",
       "status": "ok",
-      "fetched": 593,
+      "fetched": 581,
       "warnings": [
         "remote-marketing-jobs.rss: HTTP 301 Moved Permanently"
       ],
-      "ms": 1467
+      "ms": 691
     },
     {
       "id": "himalayas",
@@ -607,15 +606,15 @@
       "status": "ok",
       "fetched": 240,
       "warnings": [],
-      "ms": 459
+      "ms": 420
     },
     {
       "id": "jobicy",
       "label": "Jobicy",
       "status": "ok",
-      "fetched": 286,
+      "fetched": 283,
       "warnings": [],
-      "ms": 4860
+      "ms": 4817
     },
     {
       "id": "remoteok",
@@ -623,15 +622,15 @@
       "status": "ok",
       "fetched": 100,
       "warnings": [],
-      "ms": 478
+      "ms": 600
     },
     {
       "id": "workingnomads",
       "label": "Working Nomads",
       "status": "ok",
-      "fetched": 37,
+      "fetched": 36,
       "warnings": [],
-      "ms": 280
+      "ms": 277
     },
     {
       "id": "arbeitnow",
@@ -639,7 +638,7 @@
       "status": "ok",
       "fetched": 300,
       "warnings": [],
-      "ms": 277
+      "ms": 234
     }
   ]
 }
