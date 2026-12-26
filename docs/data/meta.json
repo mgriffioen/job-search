@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T12:53:29.501Z",
-  "durationMs": 20630,
+  "generatedAt": "2026-12-26T20:05:39.848Z",
+  "durationMs": 21171,
   "candidate": {
     "name": "Emily Griffioen",
     "headline": "Content & editorial QA — 10 years reviewing customer-facing marketing content",
@@ -148,45 +148,47 @@
     "maxAgeDays": 60
   },
   "counts": {
-    "fetched": 2493,
-    "unique": 1574,
-    "published": 78,
+    "fetched": 2509,
+    "unique": 1600,
+    "published": 77,
     "dropped": {
-      "location": 519,
+      "location": 609,
       "stale": 0,
-      "noTermMatch": 977
+      "noTermMatch": 914
     }
   },
   "terms": {
-    "editor": 27,
+    "editor": 30,
     "content specialist": 8,
     "content operations": 6,
-    "email marketing specialist": 4,
     "technical writer": 3,
     "content writer": 3,
     "copywriter": 3,
-    "content producer": 3,
-    "qa analyst": 2,
     "quality analyst": 2,
-    "copy editor": 2,
     "content reviewer": 2,
+    "content producer": 2,
     "curriculum developer": 1,
+    "email marketing specialist": 1,
+    "qa analyst": 1,
     "marketing qa": 1,
     "web content specialist": 1,
     "freelance writer": 1,
+    "quality assurance specialist": 1,
     "digital content specialist": 1,
-    "quality assurance coordinator": 1,
     "proofreader": 1,
+    "quality assurance coordinator": 1,
     "content coordinator": 1,
+    "copy editor": 1,
     "content designer": 1,
+    "qa specialist": 1,
     "editorial operations": 1,
     "editorial manager": 1,
     "qa reviewer": 1,
     "editorial quality": 1
   },
   "matchedIn": {
-    "title": 69,
-    "tags": 3,
+    "title": 70,
+    "tags": 1,
     "description": 6
   },
   "unmatched": [
@@ -266,17 +268,12 @@
       "source": "Jooble"
     },
     {
-      "title": "Director, Head of Editorial & Content",
-      "company": "Agility Robotics",
-      "source": "Jooble"
-    },
-    {
-      "title": "Onboarding Operations Coordinator",
+      "title": "Strategic Operations Specialist",
       "company": "Virtual Vocations Inc",
       "source": "Jooble"
     },
     {
-      "title": "Strategic Operations Specialist",
+      "title": "Onboarding Operations Coordinator",
       "company": "Virtual Vocations Inc",
       "source": "Jooble"
     },
@@ -286,13 +283,18 @@
       "source": "Jooble"
     },
     {
+      "title": "Director, Head of Editorial & Content",
+      "company": "Agility Robotics",
+      "source": "Jooble"
+    },
+    {
       "title": "Strategy and Operations Associate",
       "company": "Virtual Vocations Inc",
       "source": "Jooble"
     },
     {
-      "title": "Digital Production Associate",
-      "company": "Ocean Conservancy",
+      "title": "Director, Product Marketing - Portfolio",
+      "company": "Outreach",
       "source": "Jooble"
     },
     {
@@ -306,18 +308,13 @@
       "source": "Jooble"
     },
     {
-      "title": "Quality Manager Print and Decoration",
-      "company": "Stadium",
+      "title": "Remote Inpatient Coding Quality & Reimbursement Auditor",
+      "company": "Humana",
       "source": "Jooble"
     },
     {
       "title": "Information Security Engineer, Product",
       "company": "Aptos",
-      "source": "Jooble"
-    },
-    {
-      "title": "Release of Information Specialist",
-      "company": "GoHealth Urgent Care",
       "source": "Jooble"
     },
     {
@@ -331,6 +328,11 @@
       "source": "Jooble"
     },
     {
+      "title": "Release of Information Specialist",
+      "company": "GoHealth Urgent Care",
+      "source": "Jooble"
+    },
+    {
       "title": "Information Systems Analyst",
       "company": "Youth Research Inc",
       "source": "Jooble"
@@ -341,8 +343,8 @@
       "source": "Jooble"
     },
     {
-      "title": "Information Assurance Security ISSO",
-      "company": "Accenture Federal Services",
+      "title": "Senior Information Engineer",
+      "company": "True Zero Technologies",
       "source": "Jooble"
     },
     {
@@ -351,13 +353,13 @@
       "source": "Jooble"
     },
     {
-      "title": "Senior Director, Information Technology",
-      "company": "Fortive",
+      "title": "Information Assurance Security ISSO",
+      "company": "Accenture Federal Services",
       "source": "Jooble"
     },
     {
-      "title": "Senior Information Security Engineer",
-      "company": "Vail Systems Inc.",
+      "title": "Senior Director, Information Technology",
+      "company": "Fortive",
       "source": "Jooble"
     },
     {
@@ -368,11 +370,6 @@
     {
       "title": "Director, Information Security GRC",
       "company": "acquisition",
-      "source": "Jooble"
-    },
-    {
-      "title": "Information Security Analyst",
-      "company": "Harvey Nash Group",
       "source": "Jooble"
     },
     {
@@ -391,8 +388,13 @@
       "source": "Jooble"
     },
     {
-      "title": "Staff Information Security Analyst",
-      "company": "Addepar",
+      "title": "Senior Director Information Security",
+      "company": "R1 RCM",
+      "source": "Jooble"
+    },
+    {
+      "title": "Information Security Analyst",
+      "company": "Harvey Nash Group",
       "source": "Jooble"
     },
     {
@@ -407,16 +409,21 @@
     },
     {
       "title": "Email Marketing Manager",
-      "company": "King & Partners",
+      "company": "Talent Groups",
       "source": "Jooble"
     },
     {
       "title": "Email Marketing Manager",
-      "company": "Virtual Vocations Inc",
+      "company": "King & Partners",
       "source": "Jooble"
     },
     {
       "title": "Email Marketing Coordinator",
+      "company": "Virtual Vocations Inc",
+      "source": "Jooble"
+    },
+    {
+      "title": "Email Marketing Manager",
       "company": "Virtual Vocations Inc",
       "source": "Jooble"
     },
@@ -481,35 +488,29 @@
       "source": "Jooble"
     },
     {
-      "title": "Marketing Cloud & Automation Specialist (Remote)",
-      "company": "UAB Medicine",
-      "source": "Jooble"
-    },
-    {
-      "title": "Manual QA Engineer",
-      "company": "Virtual Vocations Inc",
+      "title": "Director, Lifecycle Marketing",
+      "company": "Going",
       "source": "Jooble"
     }
   ],
   "freshLast48h": 16,
-  "contract": 34,
+  "contract": 36,
   "modes": {
-    "writing": 20,
-    "reviewing": 58
+    "writing": 16,
+    "reviewing": 61
   },
   "technical": 0,
   "industries": {
-    "Marketing & advertising": 15,
-    "Media & publishing": 7,
-    "AI training & data annotation": 6,
+    "Marketing & advertising": 14,
+    "AI training & data annotation": 8,
+    "Media & publishing": 6,
+    "Healthcare & life sciences": 6,
     "Education & training": 5,
-    "Healthcare & life sciences": 4,
     "Legal": 2,
+    "Travel & hospitality": 2,
     "Retail & e-commerce": 2,
     "Staffing & recruiting": 2,
-    "Travel & hospitality": 1,
-    "Nonprofit & government": 1,
-    "Finance & insurance": 1
+    "Nonprofit & government": 1
   },
   "sources": [
     {
@@ -544,7 +545,7 @@
       "id": "adzuna",
       "label": "Adzuna",
       "status": "ok",
-      "fetched": 164,
+      "fetched": 162,
       "warnings": [
         "michigan-remote \"freelance proofreader\": 0 results (Adzuna reports 0 total matches)",
         "michigan-remote \"contract editor\": 0 results (Adzuna reports 0 total matches)",
@@ -569,7 +570,7 @@
         "us-remote \"content auditor\": 0 results (Adzuna reports 0 total matches)",
         "us-remote \"production editor\": 0 results (Adzuna reports 0 total matches)"
       ],
-      "ms": 10206
+      "ms": 9718
     },
     {
       "id": "jooble",
@@ -577,7 +578,7 @@
       "status": "ok",
       "fetched": 200,
       "warnings": [],
-      "ms": 2306
+      "ms": 2578
     },
     {
       "id": "remotive",
@@ -585,17 +586,17 @@
       "status": "ok",
       "fetched": 528,
       "warnings": [],
-      "ms": 1339
+      "ms": 1779
     },
     {
       "id": "weworkremotely",
       "label": "We Work Remotely",
       "status": "ok",
-      "fetched": 571,
+      "fetched": 586,
       "warnings": [
         "remote-marketing-jobs.rss: HTTP 301 Moved Permanently"
       ],
-      "ms": 492
+      "ms": 466
     },
     {
       "id": "himalayas",
@@ -603,7 +604,7 @@
       "status": "ok",
       "fetched": 240,
       "warnings": [],
-      "ms": 422
+      "ms": 384
     },
     {
       "id": "jobicy",
@@ -611,7 +612,7 @@
       "status": "ok",
       "fetched": 367,
       "warnings": [],
-      "ms": 4326
+      "ms": 4548
     },
     {
       "id": "remoteok",
@@ -619,7 +620,7 @@
       "status": "ok",
       "fetched": 100,
       "warnings": [],
-      "ms": 433
+      "ms": 527
     },
     {
       "id": "workingnomads",
@@ -627,7 +628,7 @@
       "status": "ok",
       "fetched": 36,
       "warnings": [],
-      "ms": 108
+      "ms": 142
     },
     {
       "id": "arbeitnow",
@@ -635,7 +636,7 @@
       "status": "ok",
       "fetched": 300,
       "warnings": [],
-      "ms": 217
+      "ms": 280
     }
   ]
 }
