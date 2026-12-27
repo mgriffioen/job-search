@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T13:04:21.887Z",
-  "durationMs": 45387,
+  "generatedAt": "2026-12-27T20:37:55.935Z",
+  "durationMs": 17800,
   "candidate": {
     "name": "Emily Griffioen",
     "headline": "Content & editorial QA — 10 years reviewing customer-facing marketing content",
@@ -148,31 +148,31 @@
     "maxAgeDays": 60
   },
   "counts": {
-    "fetched": 2531,
-    "unique": 1564,
-    "published": 84,
+    "fetched": 2508,
+    "unique": 1566,
+    "published": 76,
     "dropped": {
-      "location": 556,
+      "location": 575,
       "stale": 1,
-      "noTermMatch": 923
+      "noTermMatch": 914
     }
   },
   "terms": {
-    "editor": 11,
-    "content specialist": 10,
-    "content reviewer": 8,
-    "content writer": 7,
+    "editor": 10,
+    "content specialist": 9,
+    "content reviewer": 7,
+    "content writer": 6,
     "content operations": 6,
-    "copy editor": 5,
     "proofreader": 4,
+    "copy editor": 4,
     "technical writer": 3,
-    "content editor": 3,
-    "content quality": 3,
-    "managing editor": 2,
     "web content specialist": 2,
+    "content auditor": 2,
+    "content editor": 2,
     "copywriter": 2,
     "editorial qa": 2,
     "curriculum developer": 1,
+    "managing editor": 1,
     "freelance writer": 1,
     "digital content specialist": 1,
     "quality assurance specialist": 1,
@@ -180,17 +180,17 @@
     "editorial specialist": 1,
     "quality assurance coordinator": 1,
     "editorial quality specialist": 1,
-    "web content editor": 1,
     "freelance editorial": 1,
+    "web content editor": 1,
     "content coordinator": 1,
-    "content auditor": 1,
-    "contract copy editor": 1,
+    "content quality": 1,
+    "editorial assistant": 1,
     "content producer": 1,
     "editorial qa specialist": 1,
     "associate editor": 1
   },
   "matchedIn": {
-    "title": 75,
+    "title": 67,
     "tags": 1,
     "description": 8
   },
@@ -278,6 +278,16 @@
     {
       "title": "Remote Link Building Specialist - Editorial Outreach",
       "company": "Rankite LLC",
+      "source": "Jooble"
+    },
+    {
+      "title": "Remote AI Editorial Expert — Shape the Future of Writing",
+      "company": "Alignerr Corp.",
+      "source": "Jooble"
+    },
+    {
+      "title": "QA Tester - (Remote)",
+      "company": "Workada",
       "source": "Jooble"
     },
     {
@@ -371,28 +381,23 @@
       "source": "Jooble"
     },
     {
+      "title": "Auditor, Coding & Documentation",
+      "company": "Panacea Healthcare Solutions Inc",
+      "source": "Jooble"
+    },
+    {
+      "title": "Remote | Accountant / Auditor $50-$70/hour",
+      "company": "24-MAG",
+      "source": "Jooble"
+    },
+    {
       "title": "Coding Investigator Auditor - Work From Home",
       "company": "HCSC",
       "source": "Jooble"
     },
     {
-      "title": "Auditor, Coding & Documentation",
-      "company": "Panacea Healthcare Solutions, LLC",
-      "source": "Jooble"
-    },
-    {
       "title": "Medical Review Nurse II - Home Health Auditor",
       "company": "Machinify",
-      "source": "Jooble"
-    },
-    {
-      "title": "INTERNAL AUDITOR (REMOTE)",
-      "company": "Compass Corporate",
-      "source": "Jooble"
-    },
-    {
-      "title": "Energy Auditor for AI Training",
-      "company": "OpenTrain AI",
       "source": "Jooble"
     },
     {
@@ -461,11 +466,6 @@
       "source": "We Work Remotely"
     },
     {
-      "title": "Motion Designer",
-      "company": "garden3d",
-      "source": "We Work Remotely"
-    },
-    {
       "title": "Python Coding AI Trainer",
       "company": "Code4AI",
       "source": "We Work Remotely"
@@ -491,29 +491,29 @@
       "source": "We Work Remotely"
     },
     {
-      "title": "Customer Onboarding Specialist for Company Incorporations (Full Time)",
-      "company": "Flag Theory",
+      "title": "Head of Communications",
+      "company": "Tailscale",
       "source": "We Work Remotely"
     }
   ],
-  "freshLast48h": 12,
-  "contract": 36,
+  "freshLast48h": 15,
+  "contract": 33,
   "modes": {
-    "writing": 16,
-    "reviewing": 68
+    "writing": 15,
+    "reviewing": 61
   },
   "technical": 0,
   "industries": {
     "Marketing & advertising": 9,
     "Healthcare & life sciences": 8,
+    "Media & publishing": 7,
     "Education & training": 6,
-    "Media & publishing": 6,
-    "Retail & e-commerce": 4,
     "Travel & hospitality": 4,
-    "AI training & data annotation": 4,
+    "Retail & e-commerce": 3,
     "Staffing & recruiting": 3,
     "Nonprofit & government": 2,
-    "Legal": 2
+    "Legal": 2,
+    "AI training & data annotation": 2
   },
   "sources": [
     {
@@ -542,7 +542,7 @@
         "reserve": 12,
         "reason": "188 spendable across ~1 runs left — full budget available"
       },
-      "ms": 1
+      "ms": 0
     },
     {
       "id": "adzuna",
@@ -576,7 +576,7 @@
         "us-remote \"product content\": 0 results (Adzuna reports 0 total matches)",
         "us-remote \"catalog quality\": 0 results (Adzuna reports 0 total matches)"
       ],
-      "ms": 31410
+      "ms": 5489
     },
     {
       "id": "jooble",
@@ -584,7 +584,7 @@
       "status": "ok",
       "fetched": 200,
       "warnings": [],
-      "ms": 1983
+      "ms": 2024
     },
     {
       "id": "remotive",
@@ -592,17 +592,17 @@
       "status": "ok",
       "fetched": 528,
       "warnings": [],
-      "ms": 1022
+      "ms": 1005
     },
     {
       "id": "weworkremotely",
       "label": "We Work Remotely",
       "status": "ok",
-      "fetched": 572,
+      "fetched": 558,
       "warnings": [
         "remote-marketing-jobs.rss: HTTP 301 Moved Permanently"
       ],
-      "ms": 1900
+      "ms": 519
     },
     {
       "id": "himalayas",
@@ -610,15 +610,15 @@
       "status": "ok",
       "fetched": 240,
       "warnings": [],
-      "ms": 360
+      "ms": 367
     },
     {
       "id": "jobicy",
       "label": "Jobicy",
       "status": "ok",
-      "fetched": 459,
+      "fetched": 451,
       "warnings": [],
-      "ms": 6635
+      "ms": 6438
     },
     {
       "id": "remoteok",
@@ -626,15 +626,15 @@
       "status": "ok",
       "fetched": 100,
       "warnings": [],
-      "ms": 505
+      "ms": 540
     },
     {
       "id": "workingnomads",
       "label": "Working Nomads",
       "status": "ok",
-      "fetched": 35,
+      "fetched": 34,
       "warnings": [],
-      "ms": 674
+      "ms": 563
     },
     {
       "id": "arbeitnow",
@@ -642,7 +642,7 @@
       "status": "ok",
       "fetched": 300,
       "warnings": [],
-      "ms": 183
+      "ms": 170
     }
   ]
 }
