@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T14:52:27.294Z",
-  "durationMs": 18707,
+  "generatedAt": "2027-01-01T22:13:11.191Z",
+  "durationMs": 20890,
   "candidate": {
     "name": "Emily Griffioen",
     "headline": "Content & editorial QA — 10 years reviewing customer-facing marketing content",
@@ -148,48 +148,46 @@
     "maxAgeDays": 60
   },
   "counts": {
-    "fetched": 2088,
-    "unique": 1407,
-    "published": 72,
+    "fetched": 2097,
+    "unique": 1405,
+    "published": 75,
     "dropped": {
-      "location": 521,
+      "location": 522,
       "stale": 0,
-      "noTermMatch": 814
+      "noTermMatch": 808
     }
   },
   "terms": {
-    "editor": 25,
+    "editor": 22,
     "content specialist": 7,
-    "copywriter": 6,
-    "proofreader": 5,
+    "copywriter": 7,
+    "proofreader": 6,
+    "content editor": 3,
+    "content writer": 3,
+    "quality specialist": 3,
     "content operations": 3,
-    "content editor": 2,
     "editorial manager": 2,
     "copy editor": 2,
-    "qa specialist": 2,
+    "content quality": 2,
+    "documentation specialist": 2,
     "freelance writer": 1,
     "technical writer": 1,
-    "content audit": 1,
-    "quality specialist": 1,
-    "web content editor": 1,
-    "editorial specialist": 1,
-    "content quality": 1,
     "marketing copywriter": 1,
-    "documentation specialist": 1,
+    "content audit": 1,
+    "editorial specialist": 1,
     "editorial assistant": 1,
-    "content developer": 1,
+    "qa analyst": 1,
     "editorial qa": 1,
-    "content writer": 1,
     "content producer": 1,
     "content reviewer": 1,
     "editorial operations": 1,
-    "editorial qa specialist": 1,
-    "associate editor": 1
+    "editorial quality": 1,
+    "editorial qa specialist": 1
   },
   "matchedIn": {
-    "title": 68,
+    "title": 70,
     "tags": 2,
-    "description": 2
+    "description": 3
   },
   "unmatched": [
     {
@@ -288,18 +286,8 @@
       "source": "Jooble"
     },
     {
-      "title": "Director, Head of Editorial & Content",
-      "company": "Agility Robotics",
-      "source": "Jooble"
-    },
-    {
       "title": "College Manuscript Editorial Internship, Spring 2027",
       "company": "W.W. Norton & Company, Inc.",
-      "source": "Jooble"
-    },
-    {
-      "title": "Editorial and Media Practice Reviewer",
-      "company": "AuraOne Human Data",
       "source": "Jooble"
     },
     {
@@ -308,8 +296,28 @@
       "source": "Jooble"
     },
     {
-      "title": "Editorial, Deck & Document Designer (AI Evaluation)",
-      "company": "Confidential Client | Independent Referral Recruiter",
+      "title": "Director, Head of Editorial & Content",
+      "company": "Agility Robotics",
+      "source": "Jooble"
+    },
+    {
+      "title": "Editorial and Media Practice Reviewer",
+      "company": "AuraOne Human Data",
+      "source": "Jooble"
+    },
+    {
+      "title": "Graphic and Editorial Design Expert",
+      "company": "AuraOne Human Data",
+      "source": "Jooble"
+    },
+    {
+      "title": "Remote Senior Editorial Leader, PreK-5 Math",
+      "company": "KnowledgeWorks Global Ltd",
+      "source": "Jooble"
+    },
+    {
+      "title": "Remote Adobe Digital Experience Solutions Architect",
+      "company": "Unicon, Inc.",
       "source": "Jooble"
     },
     {
@@ -323,23 +331,8 @@
       "source": "Jooble"
     },
     {
-      "title": "Senior Editorial Designer",
-      "company": "Virtual Vocations Inc",
-      "source": "Jooble"
-    },
-    {
-      "title": "Remote Link Building Specialist - Editorial Outreach",
-      "company": "Rankite LLC",
-      "source": "Jooble"
-    },
-    {
-      "title": "QA Tester - (Remote)",
-      "company": "Workada",
-      "source": "Jooble"
-    },
-    {
-      "title": "Social Media Content Creator",
-      "company": "Virtual Vocations Inc",
+      "title": "Remote Editorial Expert—Shape the Future of AI",
+      "company": "Soundproads",
       "source": "Jooble"
     },
     {
@@ -491,28 +484,32 @@
       "title": "Marketing Contractor",
       "company": "Lessonface, PBC",
       "source": "We Work Remotely"
+    },
+    {
+      "title": "Sales Development Representative (SDR) – Fintech",
+      "company": "Chief Rebel",
+      "source": "We Work Remotely"
     }
   ],
-  "freshLast48h": 17,
-  "contract": 39,
+  "freshLast48h": 24,
+  "contract": 36,
   "modes": {
-    "writing": 12,
-    "reviewing": 60
+    "writing": 14,
+    "reviewing": 61
   },
   "technical": 1,
   "industries": {
+    "Healthcare & life sciences": 11,
+    "Marketing & advertising": 9,
     "Media & publishing": 8,
-    "Marketing & advertising": 8,
-    "Healthcare & life sciences": 7,
+    "Retail & e-commerce": 5,
     "Legal": 5,
-    "AI training & data annotation": 5,
     "Nonprofit & government": 4,
-    "Retail & e-commerce": 4,
-    "Education & training": 4,
+    "Education & training": 3,
+    "AI training & data annotation": 3,
     "Travel & hospitality": 2,
     "Software & technology": 2,
-    "Staffing & recruiting": 2,
-    "Finance & insurance": 1
+    "Staffing & recruiting": 2
   },
   "sources": [
     {
@@ -547,7 +544,7 @@
       "id": "adzuna",
       "label": "Adzuna",
       "status": "ok",
-      "fetched": 125,
+      "fetched": 126,
       "warnings": [
         "michigan-remote \"content audit\": 0 results (Adzuna reports 0 total matches)",
         "michigan-remote \"assessment editor\": 0 results (Adzuna reports 0 total matches)",
@@ -575,7 +572,7 @@
         "us-remote \"editorial quality\": 0 results (Adzuna reports 0 total matches)",
         "us-remote \"content auditor\": 0 results (Adzuna reports 0 total matches)"
       ],
-      "ms": 6900
+      "ms": 8099
     },
     {
       "id": "jooble",
@@ -583,7 +580,7 @@
       "status": "ok",
       "fetched": 200,
       "warnings": [],
-      "ms": 2084
+      "ms": 2158
     },
     {
       "id": "remotive",
@@ -591,17 +588,17 @@
       "status": "ok",
       "fetched": 432,
       "warnings": [],
-      "ms": 977
+      "ms": 1481
     },
     {
       "id": "weworkremotely",
       "label": "We Work Remotely",
       "status": "ok",
-      "fetched": 414,
+      "fetched": 403,
       "warnings": [
         "remote-marketing-jobs.rss: HTTP 301 Moved Permanently"
       ],
-      "ms": 473
+      "ms": 1867
     },
     {
       "id": "himalayas",
@@ -609,15 +606,15 @@
       "status": "ok",
       "fetched": 240,
       "warnings": [],
-      "ms": 525
+      "ms": 499
     },
     {
       "id": "jobicy",
       "label": "Jobicy",
       "status": "ok",
-      "fetched": 261,
+      "fetched": 282,
       "warnings": [],
-      "ms": 5589
+      "ms": 4846
     },
     {
       "id": "remoteok",
@@ -625,7 +622,7 @@
       "status": "ok",
       "fetched": 100,
       "warnings": [],
-      "ms": 839
+      "ms": 797
     },
     {
       "id": "workingnomads",
@@ -633,7 +630,7 @@
       "status": "ok",
       "fetched": 35,
       "warnings": [],
-      "ms": 577
+      "ms": 336
     },
     {
       "id": "arbeitnow",
@@ -641,7 +638,7 @@
       "status": "ok",
       "fetched": 300,
       "warnings": [],
-      "ms": 216
+      "ms": 232
     }
   ]
 }
